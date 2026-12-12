@@ -126,6 +126,12 @@
 .vx-wrow--push { margin-top: auto; }
 .vx-wrow b { font: 800 15px/1 var(--vx-round); color: var(--vx-ok); }
 
+/* Modo esfera: la pantalla entera es el dibujo. */
+.vx-watch__scr--face { padding: 0; }
+.vx-doodle { display: block; width: 100%; height: 100%; flex: 1; }
+.vx-doodle__t { font-family: var(--vx-round); font-weight: 600; }
+.vx-doodle__arc { letter-spacing: .4px; }
+
 /* Plan de carrera */
 .vx-runcol { display: flex; flex-direction: column; align-items: center; gap: 16px; width: 100%; }
 .vx-wlab { font: 700 11px/1 var(--vx-text); letter-spacing: .4px; color: var(--vx-run); }
@@ -167,26 +173,69 @@
 .vx-scn button[aria-pressed="true"] { background: var(--color-paper-3); color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-ink-2); }
 .vx-scn button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
 
-/* ---------- Compartir con foto (tarjeta de historia) ---------- */
+/* ---------- Compartir con foto: el estudio ---------- */
 .vx-sharecol { display: flex; flex-direction: column; align-items: center; gap: 16px; width: 100%; }
 .vx-phone--story { width: min(300px, 100%); }
 .vx-phone--story .vx-phone__scr { padding: 0; overflow: hidden; }
 .vx-story { display: block; width: 100%; height: auto; font-family: var(--vx-text); }
-.vx-story__num { font-size: 96px; font-weight: 900; letter-spacing: -3px; }
-.vx-story__unit { font-size: 20px; font-weight: 700; letter-spacing: 0; fill: #D2F6EC; }
 .vx-story__me { fill: #0D0B10; }
 .vx-story__rim { stroke: #FFB36B; stroke-opacity: .5; stroke-width: 1; }
-.vx-story__km { font-size: 6px; font-weight: 700; fill: #fff; }
-.vx-story__lab { font-size: 6.4px; font-weight: 600; letter-spacing: .5px; fill: #fff; }
-.vx-story__lab--dim { font-size: 5.4px; letter-spacing: .9px; fill-opacity: .62; }
-.vx-story__arc { font-size: 5.8px; font-weight: 600; letter-spacing: 1px; fill: #fff; }
-.vx-story__head { font-size: 6.2px; letter-spacing: 1px; fill: #fff; fill-opacity: .78; }
-.vx-story__city { font-weight: 700; letter-spacing: 1.6px; fill-opacity: 1; }
-.vx-story__title { font-size: 6.6px; font-style: italic; fill: #fff; fill-opacity: .8; }
-.vx-story__fig { font-size: 15px; font-weight: 700; fill: #fff; font-variant-numeric: tabular-nums; }
-.vx-story__u { font-size: 6.5px; font-weight: 500; fill-opacity: .67; }
-.vx-sty { opacity: 0; transition: opacity .5s; }
-.vx-sty.is-on { opacity: 1; }
+/* Las piezas: se colocan con transform (translate + scale) y se deslizan al cambiar de plantilla. */
+.vx-pc { transition: transform .9s cubic-bezier(.2,.8,.2,1), opacity .45s; }
+.vx-pc.is-off { opacity: 0; }
+.vx-sel { fill: none; stroke: #fff; stroke-opacity: .9; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: 0; transition: opacity .3s; }
+.vx-pc.is-sel .vx-sel { opacity: 1; }
+.vx-bg { opacity: 0; transition: opacity .7s; }
+.vx-bg.is-on { opacity: 1; }
+.vx-st__wm { opacity: .3; mix-blend-mode: screen; }
+.vx-st__guide, .vx-st__trash { opacity: 0; transition: opacity .25s; }
+.is-guide .vx-st__guide, .is-trash .vx-st__trash { opacity: 1; }
+.vx-st__num { font-size: 96px; font-weight: 900; letter-spacing: -3px; }
+.vx-st__numu { font-size: 20px; font-weight: 700; letter-spacing: 0; }
+.vx-st__head { font-size: 7.9px; font-weight: 600; letter-spacing: 1.2px; fill: #fff; }
+.vx-st__lab { font-size: 6.6px; font-weight: 600; letter-spacing: .8px; fill: #fff; fill-opacity: .72; }
+.vx-st__val { font: 800 18px var(--vx-round); fill: #fff; font-variant-numeric: tabular-nums; }
+.vx-st__u { font: 600 8px var(--vx-text); fill-opacity: .7; }
+.vx-st__rng { font-size: 7px; font-weight: 600; fill: #fff; fill-opacity: .85; text-anchor: end; font-variant-numeric: tabular-nums; }
+.vx-st__tr { font-size: 8px; font-weight: 600; fill: #fff; }
+
+/* ---------- Inglés: la lección ---------- */
+.vx-lesson { --vx-en: #91C1FF; --vx-green: #30D158; }
+.vx-lesson .vx-phone__scr { min-height: 560px; padding: 20px 16px 16px; gap: 14px; }
+.vx-ls__top { display: flex; align-items: center; gap: 12px; }
+.vx-ls__x svg { display: block; width: 13px; height: 13px; stroke: var(--vx-muted); stroke-width: 2; stroke-linecap: round; }
+.vx-ls__prog { flex: 1; height: 8px; border-radius: 4px; background: var(--vx-rule); overflow: hidden; }
+.vx-ls__prog i { display: block; height: 100%; width: calc(var(--f, .2) * 100%); background: var(--vx-en); border-radius: 4px; transition: width .4s ease-out; }
+.vx-ex { display: none; flex: 1; flex-direction: column; gap: 14px; }
+.vx-ex.is-on { display: flex; }
+.vx-ls__tag { align-self: flex-start; font: 700 11px/1 var(--vx-text); color: var(--vx-en); background: rgba(145,193,255,.18); padding: 6px 10px; border-radius: 999px; }
+.vx-ls__sentence { background: var(--vx-card2); border-radius: 16px; padding: 14px; font: 400 17px/1.4 var(--vx-text); }
+.vx-ls__sentence b { color: var(--vx-en); font-weight: 700; }
+.vx-ls__sub { font: 400 13px/1.3 var(--vx-text); color: var(--vx-muted); margin-top: -6px; }
+.vx-ls__verb { font: 300 30px/1.1 var(--vx-text); letter-spacing: -.3px; }
+.vx-ls__title { font: 600 21px/1.2 var(--vx-text); }
+.vx-ls__opts { display: grid; gap: 9px; }
+.vx-ls__opts--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.vx-opt { border-radius: 14px; box-shadow: inset 0 0 0 2px var(--vx-rule); padding: 13px 12px; font: 600 14px/1.25 var(--vx-text); transition: box-shadow .15s, background .15s; position: relative; }
+.vx-opt.is-sel { box-shadow: inset 0 0 0 2px var(--vx-en); background: rgba(145,193,255,.1); }
+.vx-opt.is-ok { box-shadow: inset 0 0 0 2px var(--vx-green); background: rgba(48,209,88,.14); }
+.vx-ls__opts:not(.vx-ls__opts--2) .vx-opt.is-ok::after { content: ""; position: absolute; right: 12px; top: 50%; width: 16px; height: 16px; margin-top: -8px; border-radius: 50%;
+  background: var(--vx-green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.4 8.3 L6.9 10.6 L11.6 5.6' fill='none' stroke='%230A0C0F' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat; }
+.vx-ls__foot { margin: auto -16px -16px; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; border-radius: 0 0 37px 37px; transition: background .2s; }
+.vx-ls__fb { display: none; gap: 9px; align-items: flex-start; color: var(--vx-green); font: 400 12.5px/1.35 var(--vx-text); }
+.vx-ls__fb svg { width: 20px; height: 20px; flex: none; fill: var(--vx-green); }
+.vx-ls__fb svg path { fill: none; stroke: #0A0C0F; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vx-ls__fb b { display: block; font: 700 15px/1.3 var(--vx-text); }
+.vx-ls__fb span { color: var(--vx-ink); }
+.vx-ls__fb span b { color: var(--vx-green); }
+.vx-ls__btn { display: block; text-align: center; border-radius: 999px; padding: 13px; font: 600 15px/1 var(--vx-text); background: var(--vx-en); color: var(--vx-paper); opacity: .45; transition: opacity .2s, background .2s; }
+.vx-ls__next { display: none; }
+.vx-ex.is-picked .vx-ls__btn { opacity: 1; }
+.vx-ex.is-checked .vx-ls__foot { background: rgba(48,209,88,.14); }
+.vx-ex.is-checked .vx-ls__fb { display: flex; }
+.vx-ex.is-checked .vx-ls__btn { background: var(--vx-green); }
+.vx-ex.is-checked .vx-ls__check { display: none; }
+.vx-ex.is-checked .vx-ls__next { display: inline; }
 
 /* ---------- Widgets ---------- */
 .vx-widgets { display: grid; grid-template-columns: repeat(2, minmax(0, 156px)); gap: 14px; justify-content: center; width: 100%; }
@@ -228,6 +277,25 @@
 .vx-wdots i.is-run { background: var(--vx-run); }
 .vx-wdots i.is-gym { background: var(--vx-gym); }
 .vx-wdots i.is-both { background: linear-gradient(90deg, var(--vx-run) 50%, var(--vx-gym) 50%); }
+/* A fin de mes (mediano): la cifra a la izquierda y la curva del mes a la derecha. */
+.vx-w--wide { grid-column: 1 / -1; aspect-ratio: auto; height: 156px; flex-direction: row; gap: 12px; }
+.vx-w__caps { font: 700 10px/1 var(--vx-text); letter-spacing: .3px; text-transform: uppercase; opacity: .85; }
+.vx-proj__l { display: flex; flex-direction: column; gap: 3px; width: 46%; flex: none; min-width: 0; }
+.vx-proj__v { font: 800 30px/1 var(--vx-round); font-variant-numeric: tabular-nums; margin-top: 3px; }
+.vx-proj__v small { font: 600 13px var(--vx-text); }
+.vx-proj__r { font: 600 11px/1.2 var(--vx-text); opacity: .8; font-variant-numeric: tabular-nums; }
+.vx-proj__c { margin-top: auto; font: 700 11px/1.25 var(--vx-text); }
+.vx-proj__s { font: 500 11px/1.2 var(--vx-text); opacity: .8; }
+.vx-proj__g { position: relative; flex: 1; min-width: 0; }
+.vx-proj__g svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.vx-proj__b { position: absolute; left: 0; top: calc(9.7% - 13px); font: 600 9px/1 var(--vx-text); opacity: .85; }
+/* Inglés (pequeño): un phrasal verb y su significado. */
+.vx-phr { --vx-en: #91C1FF; }
+.vx-phr__caps { display: flex; justify-content: space-between; font: 700 10px/1 var(--vx-text); text-transform: uppercase; color: var(--vx-muted); }
+.vx-phr__caps b { color: var(--vx-en); font-variant-numeric: tabular-nums; }
+.vx-phr__v { margin-top: auto; font: 800 26px/1.05 var(--vx-text); letter-spacing: -.3px; transition: opacity .25s; }
+.vx-phr__m { font: 400 12px/1.25 var(--vx-text); color: var(--vx-muted); min-height: 2.5em; transition: opacity .25s; }
+.vx-phr.is-fading .vx-phr__v, .vx-phr.is-fading .vx-phr__m { opacity: 0; }
 .vx-live { grid-column: 1 / -1; background: #000; border-radius: 26px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; min-width: 0; }
 .vx-live__t { font: 800 26px/1 var(--vx-round); font-variant-numeric: tabular-nums; color: var(--vx-ok); }
 .vx-live__x { font: 500 12px/1.3 var(--vx-text); color: var(--vx-ink2); min-width: 0; }
@@ -242,4 +310,4 @@
 .vx-car__tile { border-radius: 14px; background: var(--vx-card); padding: 10px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .vx-car__m { font: 700 10px/1 var(--vx-text); letter-spacing: .4px; }
 
-@media (prefers-reduced-motion: reduce) { .vx-bar__fill, .vx-chip, .vx-banner, .vx-delta, .vx-sty { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .vx-bar__fill, .vx-chip, .vx-banner, .vx-delta, .vx-pc, .vx-sel, .vx-bg, .vx-ls__prog i, .vx-opt, .vx-phr__v, .vx-phr__m { transition: none; } }

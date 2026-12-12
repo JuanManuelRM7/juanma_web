@@ -1,20 +1,43 @@
 {{ $t := index site.Data.vector .Language.Lang }}
-{{/* Widgets del iPhone: cifras grandes y el fondo del color de cómo vas (como los avisos del reloj). */}}
+{{/* Widgets del iPhone: cifras grandes y el fondo del color de cómo vas (como los avisos del reloj).
+     «A fin de mes» es el mediano (ProjectionPhoneWidget): la curva del mes con lo gastado, la
+     proyección con su banda del 80 %, lo habitual y el presupuesto. El de inglés cambia de
+     phrasal verb (vector.js); en la app, uno cada hora. */}}
 <div class="vx-widgets" aria-hidden="true">
-  <div class="vx-w vx-w--cal"><span class="vx-w__lab vx-w__lab--plain">OCT – NOV</span><div class="vx-cal vx-cal--mini" data-vx-cal="{{ $t.weekdays }}"></div></div>
   <div class="vx-w vx-w--today">
     <span class="vx-w__lab" style="color:var(--vx-accent)">{{ $t.today }}</span>
     <div class="vx-goalring"><b>4<small>{{ $t.of_6 }}</small></b></div>
   </div>
-  <div class="vx-w vx-w--run"><span class="vx-w__lab">{{ $t.next_race }}</span><span class="vx-w__n vx-w__n--xl">16</span><span class="vx-w__unit">{{ $t.days }}</span><span class="vx-w__foot">{{ $t.race_line }}</span></div>
   <div class="vx-w vx-w--water" style="--lvl:0.44">
     <span class="vx-w__lab" style="color:var(--vx-water)">{{ $t.water }}</span>
     <span class="vx-w__n">{{ $t.litres }} <small>/ 3 L</small></span>
     <span class="vx-w__btns"><i>+300</i><i>+500</i></span>
   </div>
-  <div class="vx-w vx-w--good">
-    <span class="vx-w__lab">{{ $t.spending }}</span><span class="vx-w__n">512 <small>€</small></span>
-    <span class="vx-w__foot">{{ $t.month_end }}</span><span class="vx-w__plus">+</span>
+  <div class="vx-w vx-w--good vx-w--wide vx-proj">
+    <div class="vx-proj__l">
+      <span class="vx-w__caps">{{ $t.proj_caps }}</span>
+      <span class="vx-proj__v">{{ $t.proj_value }}{{ if eq $.Language.Lang "es" }} <small>€</small>{{ end }}</span>
+      <span class="vx-proj__r">{{ $t.proj_range }}</span>
+      <span class="vx-proj__c">{{ $t.proj_chance }}</span>
+      <span class="vx-proj__s">{{ $t.proj_spent }}</span>
+    </div>
+    <div class="vx-proj__g">
+      <svg viewBox="0 0 150 116" preserveAspectRatio="none">
+        {{/* Días 0–31 en x (0–150) y euros 0–1.500 en y (112–4): lo habitual (punteado), la banda
+             y la mediana de la proyección (discontinua), lo gastado (llena) y el presupuesto. */}}
+        <path d="M0 112 L150 18.4" stroke="#fff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 3" fill="none" vector-effect="non-scaling-stroke"/>
+        <path d="M58 60.2 L150 27 L150 17.7 Z" fill="#fff" fill-opacity=".2"/>
+        <path d="M58 60.2 L150 22.7" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-dasharray="5 3" fill="none" vector-effect="non-scaling-stroke"/>
+        <path d="M0 112 L4.8 84.6 L9.7 82 L14.5 79.4 L19.4 77.5 L24.2 74 L29 72.5 L33.9 69 L38.7 67.4 L43.5 65 L48.4 63.6 L53.2 62 L58 60.2" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" vector-effect="non-scaling-stroke"/>
+        <path d="M0 11.2 H150" stroke="#fff" stroke-opacity=".7" stroke-width="1" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <span class="vx-proj__b">{{ $t.proj_budget }}</span>
+    </div>
+  </div>
+  <div class="vx-w vx-phr" data-vx-phr="{{ jsonify $t.phr_cards }}">
+    <span class="vx-phr__caps"><span>{{ $t.phr_caps }}</span><b data-vx-phrn>7/24</b></span>
+    <span class="vx-phr__v" data-vx-phrv>{{ index (index $t.phr_cards 0) 0 }}</span>
+    <span class="vx-phr__m" data-vx-phrm>{{ index (index $t.phr_cards 0) 1 }}</span>
   </div>
   <div class="vx-w">
     <span class="vx-w__lab" style="color:var(--vx-run)">{{ $t.week_label }}</span>

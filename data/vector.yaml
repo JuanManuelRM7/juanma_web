@@ -64,31 +64,42 @@ es:
       good: false
       banner: { kind: "alert", tone: "bad", icon: "heart", headline: "AFLOJA", value: "176", unit: "ppm", footnote: "tope 172" }
   w_kcal: "1.640 / 2.600 kcal"
-  next_race: "Próxima prueba"
-  days: "días"
-  race_line: "Media maratón · 21,1 km"
-  spending: "Gastos · nov"
-  month_end: "Fin de mes ~1.040 €"
   week_label: "ESTA SEMANA"
   week_km: "18,6"
   week_delta: "+4,2 km que la anterior"
   live_title: "Descanso · Press banca"
   live_line: "Actividad en directo en la isla dinámica y la pantalla bloqueada"
-  # Compartir con foto (share.html): la tarjeta de historia de ejemplo.
-  share_km: "12,4"
-  share_city: "ALICANTE"
-  share_date: "DOM 22 NOV  ·  08:30"
-  share_title: "Carrera matinal"
-  share_peak: "214 m"
-  share_badge_top: "ALICANTE · 22.11.26"
-  share_badge_bottom: "12,4 KM · 1:21:25 · 6:34/KM"
-  share_start_finish: "SALIDA Y META"
-  share_elevation: "ALTITUD"
-  share_labels: ["TIEMPO", "RITMO", "DESNIVEL", "PULSO"]
-  share_values: ["1:21:25", "6:34", "+86", "151"]
-  share_units: ["", "/km", "m", "ppm"]
-  share_style_label: "Estilo de la ruta"
-  share_styles: [["giant", "Gigante"], ["relief", "Relieve"], ["trace", "Trazo"], ["badge", "Sello"]]
+  # Widgets nuevos (widgets.html): «A fin de mes» y el phrasal verb de cada hora.
+  proj_caps: "A fin de mes"
+  proj_value: "1.240"
+  proj_range: "1.180 – 1.310\u00A0€"
+  proj_chance: "3\u00A0% de pasarte de 1.400\u00A0€"
+  proj_spent: "llevas 720\u00A0€"
+  proj_budget: "presupuesto"
+  phr_caps: "Inglés"
+  phr_cards: [["carry on", "seguir / continuar"], ["put off", "posponer"], ["come across", "encontrar por casualidad"], ["run out of", "quedarse sin"], ["turn down", "rechazar (una oferta)"]]
+  # El estudio de la tarjeta con foto (share.html).
+  st_header: "ALICANTE · DOM 22 NOV · 08:30"
+  st_km: "12,4"
+  st_labels: { distance: "DISTANCIA", pace: "RITMO MEDIO", bestkm: "MEJOR KM · 9", heart: "PULSO" }
+  st_values: { distance: "12,4", pace: "6:34", bestkm: "6:02", heart: "151" }
+  st_units: { distance: "km", pace: "/km", bestkm: "/km", heart: "ppm" }
+  st_charts: { pace: ["RITMO", "5:58 – 7:05 /km"], heart: ["PULSO", "128 – 168 ppm"], altitude: ["ALTITUD", "128 – 214 m"] }
+  st_trash: "Suelta aquí para quitar"
+  st_preset_label: "Plantilla"
+  st_presets: [["magazine", "Revista"], ["bigMap", "Mapa grande"], ["charts", "Gráficas"], ["minimal", "Mínima"]]
+  # La lección de phrasal verbs (english.html): tres ejercicios que vector.js va resolviendo.
+  # kind: gap (frase con hueco: before ___ after), meaning (el verbo de título) o which (el significado de título).
+  ls_check: "Comprobar"
+  ls_next: "Continuar"
+  ls_good: "¡Bien!"
+  ls_exercises:
+    - { kind: "gap", tag: "Completa", before: "Stop putting", after: "your homework and start now.", sub: "posponer", options: ["off", "over", "along", "across"], answer: 0, feedback: "put off = posponer. Stop putting off your homework and start now." }
+    - { kind: "meaning", tag: "¿Qué significa?", title: "come across", options: ["quedarse sin", "encontrar por casualidad", "sacar (un tema)", "rechazar (una oferta)"], answer: 1, feedback: "come across = encontrar por casualidad. I came across an interesting article about habits." }
+    - { kind: "which", tag: "¿Cuál es?", title: "rendirse / dejar de", sub: "¿Qué phrasal verb es?", options: ["carry on", "give up", "take off", "turn down"], answer: 1, feedback: "give up = rendirse / dejar de. Many people give up too soon." }
+  # Modo esfera del reloj (watches.html): lo dibuja vector.js con los trazos de DoodleGlyphs.
+  face: { time: "10:08", km: "23", km_prev: "ant. 18", money: "1.015", days: "18 días", steps: "8412", hr: "62", phrase: "CARRY ON · SEGUIR" }
+  cap_face: "Modo esfera: la hora, a rotulador"
 en:
   weekdays: "M,T,W,T,F,S,S"
   date: "Thursday 12 Nov"
@@ -149,27 +160,34 @@ en:
       good: false
       banner: { kind: "alert", tone: "bad", icon: "heart", headline: "EASE OFF", value: "176", unit: "bpm", footnote: "cap 172" }
   w_kcal: "1,640 / 2,600 kcal"
-  next_race: "Next race"
-  days: "days"
-  race_line: "Half marathon · 21.1 km"
-  spending: "Spending · Nov"
-  month_end: "Month end ~€1,040"
   week_label: "THIS WEEK"
   week_km: "18.6"
   week_delta: "+4.2 km on last week"
   live_title: "Rest · Bench press"
   live_line: "Live Activity in the Dynamic Island and on the Lock Screen"
-  share_km: "12.4"
-  share_city: "ALICANTE"
-  share_date: "SUN 22 NOV  ·  08:30"
-  share_title: "Morning run"
-  share_peak: "214 m"
-  share_badge_top: "ALICANTE · 22.11.26"
-  share_badge_bottom: "12.4 KM · 1:21:25 · 6:34/KM"
-  share_start_finish: "START AND FINISH"
-  share_elevation: "ELEVATION"
-  share_labels: ["TIME", "PACE", "ELEVATION GAIN", "HEART RATE"]
-  share_values: ["1:21:25", "6:34", "+86", "151"]
-  share_units: ["", "/km", "m", "bpm"]
-  share_style_label: "Route style"
-  share_styles: [["giant", "Giant"], ["relief", "Relief"], ["trace", "Trace"], ["badge", "Badge"]]
+  proj_caps: "Month end"
+  proj_value: "€1,240"
+  proj_range: "€1,180 – €1,310"
+  proj_chance: "3% chance of going over\u00A0€1,400"
+  proj_spent: "€720 so far"
+  proj_budget: "budget"
+  phr_caps: "English"
+  phr_cards: [["carry on", "to continue"], ["put off", "to delay doing something"], ["come across", "to find something by chance"], ["run out of", "to have no more of something"], ["turn down", "to refuse an offer or request"]]
+  st_header: "ALICANTE · SUN 22 NOV · 08:30"
+  st_km: "12.4"
+  st_labels: { distance: "DISTANCE", pace: "AVERAGE PACE", bestkm: "BEST KM · 9", heart: "HEART RATE" }
+  st_values: { distance: "12.4", pace: "6:34", bestkm: "6:02", heart: "151" }
+  st_units: { distance: "km", pace: "/km", bestkm: "/km", heart: "bpm" }
+  st_charts: { pace: ["PACE", "5:58 – 7:05 /km"], heart: ["HEART RATE", "128 – 168 bpm"], altitude: ["ELEVATION", "128 – 214 m"] }
+  st_trash: "Drop here to remove"
+  st_preset_label: "Template"
+  st_presets: [["magazine", "Magazine"], ["bigMap", "Big map"], ["charts", "Charts"], ["minimal", "Minimal"]]
+  ls_check: "Check"
+  ls_next: "Continue"
+  ls_good: "Nice!"
+  ls_exercises:
+    - { kind: "gap", tag: "Fill the gap", before: "Stop putting", after: "your homework and start now.", sub: "to delay doing something", options: ["off", "over", "along", "across"], answer: 0, feedback: "put off = to delay doing something. Stop putting off your homework and start now." }
+    - { kind: "meaning", tag: "What does it mean?", title: "come across", options: ["to have no more of something", "to find something by chance", "to start talking about a subject", "to refuse an offer"], answer: 1, feedback: "come across = to find something by chance. I came across an interesting article about habits." }
+    - { kind: "which", tag: "Which one?", title: "to stop trying to do something", sub: "Which phrasal verb is it?", options: ["carry on", "give up", "take off", "turn down"], answer: 1, feedback: "give up = to stop trying. Many people give up too soon." }
+  face: { time: "10:08", km: "23", km_prev: "prev. 18", money: "1,015", days: "18 days", steps: "8412", hr: "62", phrase: "CARRY ON · CONTINUE" }
+  cap_face: "Face mode: hand-drawn hours"

@@ -1,0 +1,35 @@
+{{ $t := index site.Data.vector .Language.Lang }}
+{{/* La lección de phrasal verbs (PhrasalLessonView): tres ejercicios que vector.js va resolviendo
+     en bucle (elige, comprueba, sigue). Sin JS se queda el primero, sin resolver. */}}
+<div class="vx-phone vx-lesson" aria-hidden="true" data-vx-lesson>
+  <div class="vx-phone__scr">
+    <div class="vx-ls__top">
+      <span class="vx-ls__x"><svg viewBox="0 0 12 12"><path d="M2 2 L10 10 M10 2 L2 10"/></svg></span>
+      <span class="vx-ls__prog"><i data-vx-lprog style="--f:.2"></i></span>
+    </div>
+    {{ range $i, $e := $t.ls_exercises }}
+    <div class="vx-ex{{ if eq $i 0 }} is-on{{ end }}" data-vx-ex data-answer="{{ $e.answer }}">
+      <span class="vx-ls__tag">{{ $e.tag }}</span>
+      {{ if eq $e.kind "gap" }}
+        <div class="vx-ls__sentence">{{ $e.before }} <b data-vx-gap>_____</b> {{ $e.after }}</div>
+        <div class="vx-ls__sub">{{ $e.sub }}</div>
+        <div class="vx-ls__opts vx-ls__opts--2">{{ range $e.options }}<span class="vx-opt">{{ . }}</span>{{ end }}</div>
+      {{ else if eq $e.kind "meaning" }}
+        <div class="vx-ls__verb">{{ $e.title }}</div>
+        <div class="vx-ls__opts">{{ range $e.options }}<span class="vx-opt">{{ . }}</span>{{ end }}</div>
+      {{ else }}
+        <div class="vx-ls__title">{{ $e.title }}</div>
+        <div class="vx-ls__sub">{{ $e.sub }}</div>
+        <div class="vx-ls__opts">{{ range $e.options }}<span class="vx-opt">{{ . }}</span>{{ end }}</div>
+      {{ end }}
+      <div class="vx-ls__foot">
+        <div class="vx-ls__fb">
+          <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/><path d="M5.8 10.4 L8.6 13 L14.2 7.2"/></svg>
+          <span><b>{{ $t.ls_good }}</b>{{ $e.feedback }}</span>
+        </div>
+        <span class="vx-ls__btn"><span class="vx-ls__check">{{ $t.ls_check }}</span><span class="vx-ls__next">{{ $t.ls_next }}</span></span>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</div>

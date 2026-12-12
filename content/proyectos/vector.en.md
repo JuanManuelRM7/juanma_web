@@ -1,8 +1,9 @@
 ---
 title: "Vector: my day in one direction"
-description: "A native iPhone and Apple Watch app I built for myself: workouts, food, water, spending and calendar in one place, with an arrow that shows how far along the day I am."
+description: "A native iPhone and Apple Watch app I built for myself: workouts, food, water, spending, calendar and English in one place, with an arrow that shows how far along the day I am."
 note: "It isn't on the App Store. I use it every day and show it here as a project. The screens on this page are mock-ups with sample data."
 date: 2026-11-13
+lastmod: 2026-12-12
 layout: vector
 role: "Author · design and development"
 period: "2026"
@@ -13,7 +14,7 @@ metrics:
     label: "modules in a single app"
   - value: "4"
     label: "targets: iPhone, watch, widgets and complications"
-  - value: "~37,000"
+  - value: "~44,000"
     label: "lines of Swift"
   - value: "ES · EN"
     label: "following the device language, in light and dark"
@@ -23,7 +24,7 @@ tags: ["iOS", "watchOS", "SwiftUI", "product"]
 {{< vx-row stage="phone" kicker="The idea" >}}
 ## One arrow instead of six rings
 
-Each day has a handful of goals: eat enough, drink, train if it's a training day, the English question, the tasks. The number counts the ones you've met. The arrow counts partial progress too, so it moves even before you've closed any of them.
+Each day has a handful of goals: eat enough, drink, train if it's a training day, the English lesson, the tasks. The number counts the ones you've met. The arrow counts partial progress too, so it moves even before you've closed any of them.
 
 - Only what makes sense today counts: on a rest day, the workout goal isn't there.
 - The same calculation on the iPhone, the watch and the widget.
@@ -39,21 +40,33 @@ Four weeks in a grid: the previous two, the current one and the next. Done days 
 {{< /vx-row >}}
 
 {{< vx-row stage="share" kicker="Sharing" >}}
-## Your run, with your photo and the distance behind you
+## Your run, with your photo and every stat where you want it
 
-To share a run you pick a photo from the library or take one on the spot. The iPhone separates whatever is in the foreground and puts the distance, huge, behind it, like a magazine cover.
+To share a run you pick a photo and build the card in a studio: every stat is a piece you drag, enlarge or rotate with two fingers. There are centre guides and a bin at the bottom to remove whatever you don't need.
 
-- The number finds a spot on its own where you cover it a little without making it hard to read, wherever you are in the photo.
-- Four route styles: Giant, painted with light, behind you or in front without covering your face; Relief, in 3D with the elevation; Trace, thin and with the kilometres; and Badge, with the stats around it.
-- Everything is computed on the iPhone with Vision, offline. There's also a map card and a sticker with a transparent background.
+- Three backgrounds: your photo with the street map behind you, like a watermark; half map and half photo; or just the photo.
+- Pieces for everything: the big number, place and date, a map window, distance, time, pace, best km, heart rate, elevation gain, the weather on the day, and charts of pace, heart rate, elevation, temperature and splits.
+- The big number can go behind you: the iPhone cuts you out with Vision and places it where you cover it a little, never over your face. Four templates to start from, and your layout is saved for next time.
+{{< /vx-row >}}
+
+{{< vx-row stage="english" kicker="English" flip="true" >}}
+## Phrasal verbs, in short lessons
+
+A course of 420 meanings across 25 topics, from the essentials to work, travel or emotions. It starts with the 85 that have already come up in my classes, and each lesson mixes three new ones with the reviews that are due.
+
+- Seven kinds of exercise: what it means, which one it is, filling the gap, matching, putting the words in order, typing it, and whether it splits around a pronoun.
+- Spaced repetition per meaning: what you miss comes back the same day, and what you get right takes longer and longer to come back.
+- XP and a streak, and the lesson counts as a goal for the day. The watch has a quick review, and the widgets and the watch face show a different phrasal verb every hour.
 {{< /vx-row >}}
 
 {{< vx-block stage="watches" kicker="Apple Watch" >}}
 ## The whole app on your wrist
 
-It isn't a remote for the iPhone. The watch has nine pages, one per module: you log water, food or an expense right there, start the gym routine or the run, and everything syncs back to the iPhone.
+It isn't a remote for the iPhone. The watch has one page per module: you log water, food or an expense right there, start the gym routine or the run, review English, and everything syncs back to the iPhone. If the watch app closes in the middle of a workout, it recovers it.
 
-For the watch face there are complications that fit between the hour markers: days to the next race, the best time to run according to the forecast, what's left of the budget, this week's kilometres, shoe wear and the day's goals.
+For the watch face there are complications that fit between the hour markers: days to the next race, the best time to run according to the forecast, what's left of the budget, this week's kilometres, shoe wear, the day's goals, the English lesson and a different phrasal verb every hour.
+
+And inside the app there's a face mode: the time in hand-drawn marker digits that are redrawn every minute, this week's kilometres and the budget as arcs, steps and heart rate, and the phrasal verb of the hour curved along the bottom. With your wrist down it dims and only the time changes.
 {{< /vx-block >}}
 
 {{< vx-row stage="run" kicker="Running coach" >}}
@@ -71,9 +84,10 @@ The watch reads races from the calendar and sets up the goal: distance, time and
 
 Widgets for the Home Screen and the Lock Screen, in the same language as the watch alerts: big numbers, little text and a background in the colour of how you're doing. Rest between sets shows up as a Live Activity.
 
-- This month's spending in green, yellow or red depending on the month-end projection, with a button to log another expense.
+- Spending: this month's in green, yellow or red depending on the projection, how the month will end with its margin and the chance of going over budget, and what you've saved.
 - Water fills the background as you drink, with buttons to add more without opening the app.
 - Today's goals as a ring with one segment per goal, and this week's kilometres against last week's.
+- English: a different phrasal verb every hour, or just the expression, to reveal the meaning with a tap.
 {{< /vx-row >}}
 
 {{< vx-row stage="car" kicker="CarPlay · StandBy" >}}
@@ -89,13 +103,13 @@ The workout calendar also lives on the car screen. It's designed for that place:
 {{< /vx-block >}}
 
 {{< vx-tiles >}}
-{{< vx-tile k="Running" color="run" title="A projected time for every race" >}}It reads races from the calendar, estimates your time from your recent runs and gives you the pace per kilometre. Splits, heart-rate zones and cadence, live, plus the kilometres on each pair of shoes, with a heads-up when it's time to replace them.{{< /vx-tile >}}
-{{< vx-tile k="Gym" color="gym" title="Routines you follow from the watch" >}}An exercise catalogue, sets with last time's reference, and a rest timer that stays visible even with the iPhone locked.{{< /vx-tile >}}
+{{< vx-tile k="Running" color="run" title="A projected time for every race" >}}It reads races from the calendar, estimates your time from your recent runs and gives you the pace per kilometre. Splits, heart-rate zones and cadence, live, the kilometres on each pair of shoes and, for Strava, every run as a file you upload by hand.{{< /vx-tile >}}
+{{< vx-tile k="Gym" color="gym" title="Routines you follow from the watch" >}}An exercise catalogue, sets with last time's reference, and a rest timer that stays visible even with the iPhone locked. Every session goes into Health, including the ones done on the iPhone, and comes out as a file, with its sets, to upload to Strava by hand.{{< /vx-tile >}}
 {{< vx-tile k="Food" color="warn" title="A calorie goal that moves with you" >}}Resting energy plus the real activity Health measures, so it rises through the day. Thousands of foods offline and a barcode scanner.{{< /vx-tile >}}
-{{< vx-tile k="Spending" color="accent" title="How the month will end, not just how it's going" >}}A budget per category, yearly costs spread month by month, and a month-end projection that accounts for pending fixed costs and your variable spending rate. You can also log an expense by telling Siri or from Control Centre.{{< /vx-tile >}}
+{{< vx-tile k="Spending" color="accent" title="How the month will end, not just how it's going" >}}A budget per category and per month, yearly costs spread month by month, and a month-end projection that accounts for pending fixed costs and your variable spending rate, with an 80% margin and the chance of going over. Around 120 icons by theme, and you can also log an expense by telling Siri or from Control Centre.{{< /vx-tile >}}
 {{< vx-tile k="Water and creatine" color="water" title="Log in one tap, from wherever you are" >}}From the app, the watch, the widget or the watch face. The litre goal is yours, and creatine is ticked off when you take it.{{< /vx-tile >}}
 {{< vx-tile k="Calendar and weather" color="accent" title="Every event, with its forecast" >}}System calendar and reminders in one view. Next to each event, the forecast for that place and time, and a heads-up beforehand if rain, heat or an official warning is coming.{{< /vx-tile >}}
-{{< vx-tile k="English" color="gym" title="One question a day" >}}B2 and C1 vocabulary and expressions, answered from the iPhone or the watch. It counts as a goal for the day.{{< /vx-tile >}}
+{{< vx-tile k="English" color="gym" title="A phrasal verb course" >}}420 meanings across 25 topics, with spaced repetition, XP and a streak. A quick review on the watch and a phrasal verb every hour in the widgets and on the watch face. The lesson, or the question of the day, counts as a goal.{{< /vx-tile >}}
 {{< vx-tile k="Achievements" color="warn" title="XP, levels and medals" >}}Everything you do adds up. More than a hundred medals, a streak that rewards consistency and, at the end of the year, a recap of what you ran, trained and spent.{{< /vx-tile >}}
 {{< vx-tile k="Lab" color="muted" title="What moves together in your days" >}}It cross-references food, spending and training over the last 120 days: Pearson correlation with its confidence interval, a significance test and day-to-next-day relationships. It shows the scatter plot, not just the number.{{< /vx-tile >}}
 {{< /vx-tiles >}}
