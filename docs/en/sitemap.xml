@@ -2,17 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://juanmanuel.petrer.eu/en/tags/ios/</loc>
+    <loc>https://juanmanuel.petrer.eu/en/tags/atmospheric-blocking/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/en/tags/data-labelling/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/en/tags/era5/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="https://juanmanuel.petrer.eu/tags/ios/"
+                href="https://juanmanuel.petrer.eu/tags/era5/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://juanmanuel.petrer.eu/en/tags/ios/"
+                href="https://juanmanuel.petrer.eu/en/tags/era5/"
                 />
   </url><url>
     <loc>https://juanmanuel.petrer.eu/en/</loc>
@@ -28,9 +34,6 @@
                 href="https://juanmanuel.petrer.eu/en/"
                 />
   </url><url>
-    <loc>https://juanmanuel.petrer.eu/en/tags/product/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://juanmanuel.petrer.eu/en/proyectos/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -44,17 +47,30 @@
                 href="https://juanmanuel.petrer.eu/en/proyectos/"
                 />
   </url><url>
-    <loc>https://juanmanuel.petrer.eu/en/tags/swiftui/</loc>
+    <loc>https://juanmanuel.petrer.eu/en/tags/python/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="https://juanmanuel.petrer.eu/tags/swiftui/"
+                href="https://juanmanuel.petrer.eu/tags/python/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://juanmanuel.petrer.eu/en/tags/swiftui/"
+                href="https://juanmanuel.petrer.eu/en/tags/python/"
+                />
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/en/proyectos/blocking-label-review/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://juanmanuel.petrer.eu/proyectos/blocking-label-review/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://juanmanuel.petrer.eu/en/proyectos/blocking-label-review/"
                 />
   </url><url>
     <loc>https://juanmanuel.petrer.eu/en/tags/</loc>
@@ -68,6 +84,35 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://juanmanuel.petrer.eu/en/tags/"
+                />
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/en/tags/ios/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://juanmanuel.petrer.eu/tags/ios/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://juanmanuel.petrer.eu/en/tags/ios/"
+                />
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/en/tags/product/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/en/tags/swiftui/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://juanmanuel.petrer.eu/tags/swiftui/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://juanmanuel.petrer.eu/en/tags/swiftui/"
                 />
   </url><url>
     <loc>https://juanmanuel.petrer.eu/en/proyectos/vector/</loc>

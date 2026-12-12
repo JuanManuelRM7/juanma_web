@@ -8,18 +8,24 @@
     <loc>https://juanmanuel.petrer.eu/blog/</loc>
     <lastmod>2026-06-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://juanmanuel.petrer.eu/tags/ios/</loc>
+    <loc>https://juanmanuel.petrer.eu/tags/bloqueo-atmosf%C3%A9rico/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/tags/era5/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://juanmanuel.petrer.eu/en/tags/ios/"
+                href="https://juanmanuel.petrer.eu/en/tags/era5/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="https://juanmanuel.petrer.eu/tags/ios/"
+                href="https://juanmanuel.petrer.eu/tags/era5/"
                 />
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/tags/etiquetado/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://juanmanuel.petrer.eu/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
@@ -34,9 +40,6 @@
                 href="https://juanmanuel.petrer.eu/"
                 />
   </url><url>
-    <loc>https://juanmanuel.petrer.eu/tags/producto/</loc>
-    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://juanmanuel.petrer.eu/proyectos/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -50,17 +53,30 @@
                 href="https://juanmanuel.petrer.eu/proyectos/"
                 />
   </url><url>
-    <loc>https://juanmanuel.petrer.eu/tags/swiftui/</loc>
+    <loc>https://juanmanuel.petrer.eu/tags/python/</loc>
     <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://juanmanuel.petrer.eu/en/tags/swiftui/"
+                href="https://juanmanuel.petrer.eu/en/tags/python/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="https://juanmanuel.petrer.eu/tags/swiftui/"
+                href="https://juanmanuel.petrer.eu/tags/python/"
+                />
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/proyectos/blocking-label-review/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://juanmanuel.petrer.eu/en/proyectos/blocking-label-review/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://juanmanuel.petrer.eu/proyectos/blocking-label-review/"
                 />
   </url><url>
     <loc>https://juanmanuel.petrer.eu/tags/</loc>
@@ -74,6 +90,35 @@
                 rel="alternate"
                 hreflang="es"
                 href="https://juanmanuel.petrer.eu/tags/"
+                />
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/tags/ios/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://juanmanuel.petrer.eu/en/tags/ios/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://juanmanuel.petrer.eu/tags/ios/"
+                />
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/tags/producto/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://juanmanuel.petrer.eu/tags/swiftui/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://juanmanuel.petrer.eu/en/tags/swiftui/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://juanmanuel.petrer.eu/tags/swiftui/"
                 />
   </url><url>
     <loc>https://juanmanuel.petrer.eu/proyectos/vector/</loc>
@@ -373,9 +418,6 @@
   </url><url>
     <loc>https://juanmanuel.petrer.eu/tags/modelos-matem%C3%A1ticos/</loc>
     <lastmod>2025-10-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://juanmanuel.petrer.eu/tags/bloqueo-atmosf%C3%A9rico/</loc>
-    <lastmod>2025-10-07T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://juanmanuel.petrer.eu/tags/bloqueo-en-omega/</loc>
     <lastmod>2025-10-07T00:00:00+00:00</lastmod>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Data Labelling on Juan Manuel Ruiz Muñoz</title>
+    <link>https://juanmanuel.petrer.eu/en/tags/data-labelling/</link>
+    <description>Recent content in Data Labelling on Juan Manuel Ruiz Muñoz</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://juanmanuel.petrer.eu/en/tags/data-labelling/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reviewing atmospheric blocking labels</title>
+      <link>https://juanmanuel.petrer.eu/en/proyectos/blocking-label-review/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://juanmanuel.petrer.eu/en/proyectos/blocking-label-review/</guid>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Before training a model on objective labels, someone has to look at them. This tool makes looking at 40 years of maps fast, and keeps a record of every decision.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://juanmanuelruizm.github.io/blocking-label-review/&#34;&gt;Try the demo&lt;/a&gt;&lt;/strong&gt;: the August 2003 heatwave, with real ERA5 data, nothing to install. Your verdicts are only stored in your browser.&lt;/p&gt;&#xA;&lt;h2 id=&#34;the-problem&#34;&gt;The problem&lt;/h2&gt;&#xA;&lt;p&gt;In my &lt;a href=&#34;https://juanmanuel.petrer.eu/blog/tfg/&#34;&gt;bachelor&amp;rsquo;s thesis&lt;/a&gt; I identified atmospheric blocking from HYSPLIT back-trajectories, with a part of subjective judgement. The follow-up aims to train a model on objective labels for 1986–2025, and those labels come from a rule on ERA5 500 hPa geopotential height (Z500). A point of the thesis grid (2.5°, 30°W–30°E × 30–65°N) is blocked if:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

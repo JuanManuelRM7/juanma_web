@@ -6,8 +6,15 @@
     <description>ML Engineer especializado en Computer Vision y LLMs: detección de defectos industriales, OCR multimodal con LoRA y sistemas RAG en producción. Físico con formación avanzada en Matemáticas. Proyectos, publicaciones y blog de Juan Manuel Ruiz Muñoz.</description>
     <generator>Hugo</generator>
     <language>es</language>
-    <lastBuildDate>Fri, 13 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://juanmanuel.petrer.eu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Revisión de etiquetas de bloqueo atmosférico</title>
+      <link>https://juanmanuel.petrer.eu/proyectos/blocking-label-review/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://juanmanuel.petrer.eu/proyectos/blocking-label-review/</guid>
+      <description>Una app local, con demo web, para comprobar mapa a mapa si una regla objetiva de bloqueo acierta antes de entrenar con ella un modelo: Z500 de ERA5, criterios de la regla, catálogos y trayectorias, con una tecla por veredicto.</description>
+    </item>
     <item>
       <title>Vector: mi día en una sola dirección</title>
       <link>https://juanmanuel.petrer.eu/proyectos/vector/</link>

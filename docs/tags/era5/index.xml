@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ERA5 on Juan Manuel Ruiz Muñoz</title>
+    <link>https://juanmanuel.petrer.eu/tags/era5/</link>
+    <description>Recent content in ERA5 on Juan Manuel Ruiz Muñoz</description>
+    <generator>Hugo</generator>
+    <language>es</language>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://juanmanuel.petrer.eu/tags/era5/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Revisión de etiquetas de bloqueo atmosférico</title>
+      <link>https://juanmanuel.petrer.eu/proyectos/blocking-label-review/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://juanmanuel.petrer.eu/proyectos/blocking-label-review/</guid>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Antes de entrenar un modelo con etiquetas objetivas, alguien tiene que mirarlas. Esta herramienta hace que mirar 40 años de mapas sea rápido y deja constancia de cada decisión.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://juanmanuelruizm.github.io/blocking-label-review/&#34;&gt;Probar la demo&lt;/a&gt;&lt;/strong&gt;: la ola de calor de agosto de 2003, con datos reales de ERA5, sin instalar nada. Los veredictos se guardan solo en tu navegador.&lt;/p&gt;&#xA;&lt;h2 id=&#34;el-problema&#34;&gt;El problema&lt;/h2&gt;&#xA;&lt;p&gt;En el &lt;a href=&#34;https://juanmanuel.petrer.eu/blog/tfg/&#34;&gt;TFG&lt;/a&gt; identifiqué bloqueos atmosféricos a partir de retrotrayectorias de HYSPLIT, con una parte de juicio subjetivo. La continuación quiere entrenar un modelo con etiquetas objetivas de 1986 a 2025, y esas etiquetas salen de una regla sobre la altura geopotencial de 500 hPa (Z500) de ERA5. Un punto de la malla del TFG (2,5°, 30°O–30°E × 30–65°N) está bloqueado si:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

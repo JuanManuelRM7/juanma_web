@@ -310,6 +310,27 @@
 
 <div class="ledger__row" role="row">
   <div role="cell">
+    <h3><a href="/en/proyectos/blocking-label-review/" data-i18n="proj_title_blocking-label-review">Reviewing atmospheric blocking labels</a></h3>
+    <p data-i18n="proj_desc_blocking-label-review">A local app with a web demo for checking, map by map, an objective blocking rule over 40 years of ERA5 before training on it: Z500, the rule&#39;s criteria, catalogues and 3D trajectories, one key per verdict.</p>
+  </div>
+  <span role="cell" class="ledger__cap">Python · xarray · ERA5 · Plotly.js</span>
+  <span role="cell" class="ledger__state"><span class="dot dot--off" aria-hidden="true"></span><span data-i18n="status_active">Active</span></span>
+  <span role="cell" class="ledger__go">
+    <a href="/en/proyectos/blocking-label-review/" data-i18n="action_case_study">Case study</a>
+    <a href="https://github.com/juanmanuelruizm/blocking-label-review" target="_blank" rel="noopener noreferrer" data-i18n="action_repo">Code</a>
+    
+    
+    <a href="https://juanmanuelruizm.github.io/blocking-label-review/" target="_blank" rel="noopener noreferrer">Demo</a>
+  </span>
+</div>
+
+
+
+
+
+
+<div class="ledger__row" role="row">
+  <div role="cell">
     <h3><a href="https://github.com/juanmanuelruizm/chatbot" target="_blank" rel="noopener noreferrer" data-i18n="proj_title_agente-ollama">Local agent with Ollama: tool calling and RAG</a></h3>
     <p data-i18n="proj_desc_agente-ollama">A fully local console agent with native tools (files, web search, Python execution) and RAG over your own documents with ChromaDB.</p>
   </div>
@@ -850,6 +871,8 @@ document.addEventListener('DOMContentLoaded', function () {
       
       <div class="cmdk-group" data-group data-i18n="cmdk_group_cases">Case studies</div>
       
+      <button class="cmdk-item" data-action="goto" data-target="/en/proyectos/blocking-label-review/" data-keywords="proyecto project caso estudio case study atmospheric blocking ERA5 data labelling Python"><i class="fas fa-project-diagram"></i><span>Reviewing atmospheric blocking labels</span></button>
+      
       <button class="cmdk-item" data-action="goto" data-target="/en/proyectos/vector/" data-keywords="proyecto project caso estudio case study iOS watchOS SwiftUI product"><i class="fas fa-project-diagram"></i><span>Vector: my day in one direction</span></button>
       
       <button class="cmdk-item" data-action="goto" data-target="/en/proyectos/vcalib/" data-keywords="proyecto project caso estudio case study computer vision RF-DETR domain shift PyTorch"><i class="fas fa-project-diagram"></i><span>vcalib: differentiable calibration filters for RF-DETR under illumination shift</span></button>
@@ -921,6 +944,7 @@ window.__terminalData = {
         { title: "GLM-OCR + LoRA para extraer campos de tickets y facturas", tech: "GLM-OCR · LoRA · LLaMA-Factory" },
         { title: "vision-pytorch: pipelines DINOv2/v3 para clasificación y features", tech: "PyTorch · DINOv2 · DINOv3" },
         { title: "Identificación lagrangiana de bloqueos atmosféricos (TFG)", tech: "Python · HYSPLIT · ERA5" },
+        { title: "Revisión de etiquetas de bloqueo atmosférico", tech: "Python · xarray · ERA5" },
         { title: "Agente local con Ollama: tool calling y RAG", tech: "Python · Ollama · ChromaDB" },
         { title: "Vector: app personal para iPhone y Apple Watch", tech: "SwiftUI · SwiftData · HealthKit" },
       ],
@@ -942,6 +966,7 @@ window.__terminalData = {
         { title: "GLM-OCR + LoRA for key information extraction on receipts and invoices", tech: "GLM-OCR · LoRA · LLaMA-Factory" },
         { title: "vision-pytorch: DINOv2/v3 pipelines for classification and features", tech: "PyTorch · DINOv2 · DINOv3" },
         { title: "Lagrangian identification of atmospheric blocking (bachelor's thesis)", tech: "Python · HYSPLIT · ERA5" },
+        { title: "Reviewing atmospheric blocking labels", tech: "Python · xarray · ERA5" },
         { title: "Local agent with Ollama: tool calling and RAG", tech: "Python · Ollama · ChromaDB" },
         { title: "Vector: a personal iPhone and Apple Watch app", tech: "SwiftUI · SwiftData · HealthKit" },
       ],
