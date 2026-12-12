@@ -34,4 +34,12 @@
     </div></div>
     <figcaption>{{ $t.cap_gym }}</figcaption>
   </figure>
+  <figure class="vx-wcol">
+    <div class="vx-watch vx-watch--sm"><div class="vx-watch__scr vx-watch__scr--face">
+      {{/* «Modo esfera» (DoodleFaceView): vector.js lo dibuja con los trazos de la app y lo redibuja
+           como si pasara un minuto. Datos de ejemplo. */}}
+      <svg class="vx-doodle" viewBox="0 0 184 228" data-vx-doodle="{{ jsonify $t.face }}"></svg>
+    </div></div>
+    <figcaption>{{ $t.cap_face }}</figcaption>
+  </figure>
 </div>
