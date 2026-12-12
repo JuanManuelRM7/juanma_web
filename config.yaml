@@ -292,6 +292,19 @@ languages:
               posts:
                 - title: "Post (ES)"
                   url: "/blog/tfg/"
+          - id: blocking-label-review
+            title: "Reviewing atmospheric blocking labels"
+            description: "A local app with a web demo for checking, map by map, an objective blocking rule over 40 years of ERA5 before training on it: Z500, the rule's criteria, catalogues and 3D trajectories, one key per verdict."
+            tech: [Python, xarray, ERA5, Plotly.js]
+            icon: "fas fa-cloud-sun"
+            color: "amber"
+            status: active
+            links:
+              repo: "https://github.com/juanmanuelruizm/blocking-label-review"
+              case_study: "/en/proyectos/blocking-label-review/"
+              more:
+                - title: "Demo"
+                  url: "https://juanmanuelruizm.github.io/blocking-label-review/"
           - id: agente-ollama
             title: "Local agent with Ollama: tool calling and RAG"
             description: "A fully local console agent with native tools (files, web search, Python execution) and RAG over your own documents with ChromaDB."
@@ -597,6 +610,19 @@ params:
           posts:
             - title: "Post"
               url: "/blog/tfg/"
+      - id: blocking-label-review
+        title: "Revisión de etiquetas de bloqueo atmosférico"
+        description: "App local con demo web para comprobar, mapa a mapa, una regla objetiva de bloqueo sobre 40 años de ERA5 antes de entrenar con ella: Z500, criterios de la regla, catálogos y trayectorias 3D, con una tecla por veredicto."
+        tech: [Python, xarray, ERA5, Plotly.js]
+        icon: "fas fa-cloud-sun"
+        color: "amber"
+        status: active
+        links:
+          repo: "https://github.com/juanmanuelruizm/blocking-label-review"
+          case_study: "/proyectos/blocking-label-review/"
+          more:
+            - title: "Demo"
+              url: "https://juanmanuelruizm.github.io/blocking-label-review/"
       - id: agente-ollama
         title: "Agente local con Ollama: tool calling y RAG"
         description: "Agente de consola 100 % local con herramientas nativas (ficheros, búsqueda web, ejecución de Python) y RAG sobre documentos propios con ChromaDB."
