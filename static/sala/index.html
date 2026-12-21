@@ -6,14 +6,14 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Sala privada</title>
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=2">
 <main data-pagefind-ignore>
 <header><span>SOLO PER TE</span><span id="num">2027</span></header>
 <div class="vinilo" aria-hidden="true"></div>
 <section id="entrada">
 <h1>Sala privada</h1>
-<p>Escanea el código de tu vale o pega la clave que recibiste.</p>
-<form><label for="clave">Clave de la entrada</label><input id="clave" type="password" autocomplete="off" required spellcheck="false"><button>Abrir la pista</button></form>
+<p>Escanea el QR de tu agenda o pega aquí su enlace completo. Las cuatro cifras te las pediré después.</p>
+<form><label for="clave">Enlace del QR</label><input id="clave" type="password" autocomplete="off" required spellcheck="false"><button>Abrir la pista</button></form>
 <p id="error" role="status"></p>
 </section>
 <section hidden id="espera" aria-live="polite">
@@ -24,13 +24,26 @@
 <button id="volver">Cerrar la entrada</button>
 </section>
 <section hidden id="juego">
+<div id="reto">
 <h1>Indovina la canzone</h1><p class="sub">Adivina la canción</p>
 <audio hidden controls preload="none"></audio>
 <div id="pistas" aria-live="polite"></div>
 <button id="mas">Otra pista</button>
+<form id="canje" autocomplete="off">
+<p>¿Ya la tienes? Dime el título y, si aciertas, te paso las cuatro cifras.</p>
+<label for="pin">Código del premio</label>
+<input id="pin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="····" required autocomplete="off" aria-describedby="fallo">
+<p id="fallo" role="status"></p>
+<button id="descubrir">Descubrir mi premio</button>
+</form>
+</div>
+<div id="premio" hidden>
+<h1 tabindex="-1">Hai indovinato!</h1>
+<p class="sub">¡Has acertado!</p>
 <aside><small>VALE PARA DOS</small><h2 id="titulo"></h2><p id="plan"></p></aside>
-<p>Ya puedes canjearlo. Dime el título y, si aciertas, te firmo el vale y elegimos día.</p>
+<p class="firma">Tú eliges el día y yo te firmo el vale.</p>
+</div>
 <button id="fin">Cerrar la entrada</button>
 </section></main>
-<script src="lector.js"></script>
+<script src="lector.js?v=2"></script>
 </html>
