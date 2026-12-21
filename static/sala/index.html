@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Sala privada</title>
+<link rel="stylesheet" href="estilo.css">
+<main data-pagefind-ignore>
+<header><span>SOLO PER TE</span><span id="num">2027</span></header>
+<div class="vinilo" aria-hidden="true"></div>
+<section id="entrada">
+<h1>Sala privada</h1>
+<p>Escanea el código de tu vale o pega la clave que recibiste.</p>
+<form><label for="clave">Clave de la entrada</label><input id="clave" type="password" autocomplete="off" required spellcheck="false"><button>Abrir la pista</button></form>
+<p id="error" role="status"></p>
+</section>
+<section hidden id="espera" aria-live="polite">
+<h1>Ancora un po’</h1>
+<p class="sub">Un poquito más…</p>
+<aside><small>CANJEABLE DESDE EL</small><h2 id="fecha"></h2></aside>
+<p>Guarda el vale. A partir de ese día, vuelve a escanearlo para ver las pistas y adivinar la canción.</p>
+<button id="volver">Cerrar la entrada</button>
+</section>
+<section hidden id="juego">
+<h1>Indovina la canzone</h1><p class="sub">Adivina la canción</p>
+<audio hidden controls preload="none"></audio>
+<div id="pistas" aria-live="polite"></div>
+<button id="mas">Otra pista</button>
+<aside><small>VALE PARA DOS</small><h2 id="titulo"></h2><p id="plan"></p></aside>
+<p>Ya puedes canjearlo. Dime el título y, si aciertas, te firmo el vale y elegimos día.</p>
+<button id="fin">Cerrar la entrada</button>
+</section></main>
+<script src="lector.js"></script>
+</html>
