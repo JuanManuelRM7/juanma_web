@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color:#1b3353;background:#f6f0e5;font-family:-apple-system,BlinkMacSystemFont,"Gill Sans",sans-serif}
+body{margin:0;padding:clamp(12px,4vw,36px);background:radial-gradient(ellipse at 50% 20%,#fffdf9,transparent 70%);min-height:100vh}
+main{max-width:33rem;margin:auto;text-align:center;padding:0 12px 30px}
+header{display:flex;align-items:center;justify-content:space-between;font:600 .68rem system-ui;letter-spacing:.21em;padding:12px 0;border-bottom:1px solid #c29a59}
+i,.estrella{color:#976527;font:normal 1rem Georgia}
+h1,.papel{font:italic clamp(2.05rem,9vw,3rem)/1.12 Georgia,serif;margin:0;text-wrap:balance}
+p{margin:1rem auto 1.6rem;line-height:1.55;max-width:23em;text-wrap:pretty}
+#sobre{position:relative;width:min(64%,230px);aspect-ratio:1.58;margin:clamp(52px,10vh,90px) auto 37px;background:#122942;border-radius:4px;box-shadow:0 15px 25px -13px #10253370;perspective:700px}
+#sobre div{position:absolute;inset:0}
+#sobre .papel{inset:6%;background:#fffaf0;color:#976527;padding:8% 0;font-size:1.5rem;transition:transform .55s .45s}
+.frente{background:linear-gradient(32deg,#1c3b60 50%,#274971 50%);clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%);border-radius:4px}
+.frente:after{content:"";position:absolute;inset:0;background:#203e63;clip-path:polygon(0 100%,50% 44%,100% 100%)}
+.solapa{clip-path:polygon(0 0,100% 0,50% 59%);background:linear-gradient(#31537a,#234063);transform-origin:top;transition:transform .5s}
+#sobre .sello{inset:55% auto auto 50%;transform:translate(-50%,-50%);background:#d6a354;color:#442e10;border:2px solid #ecc27e;outline:1px solid #b27b32;width:17%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;box-shadow:0 3px 4px #11284060;transition:opacity .2s}
+.abierto .solapa{transform:rotateX(180deg);z-index:-1}
+.abierto .sello{opacity:0}
+#sobre.abierto .papel{transform:translateY(-42%)}
+#reloj{display:flex;justify-content:center;gap:clamp(10px,4vw,24px);margin:2rem auto 1.3rem}
+#reloj span{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:#805621}
+b{display:block;color:#1b3353;font:clamp(1.75rem,8vw,2.4rem) Georgia;letter-spacing:0;margin-bottom:5px;font-variant-numeric:tabular-nums}
+.fecha,time{font:italic 1.1rem/1.5 Georgia;color:#72552f}
+button{color:#fffcf6;background:#1b3353;border:0;border-radius:5px;font-size:1rem;padding:15px 27px;cursor:pointer}
+button:disabled{opacity:.7}
+article{margin:28px auto 16px;text-align:left;background:#fffcf6;padding:clamp(16px,5vw,36px);box-shadow:0 6px 21px #80562112;border-top:2px solid #c2934d;overflow-wrap:anywhere}
+article h1{font-size:2rem;margin:20px 0}
+#texto{white-space:pre-wrap;font:1.17rem/1.66 Georgia,serif}
+.estrella{text-align:center;margin:24px auto 0}
+#cerrar{color:#1b3353;background:none;text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

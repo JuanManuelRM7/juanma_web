@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.drand.sh https://api2.drand.sh; base-uri 'none'; form-action 'none'">
+<title>Una lettera per te</title>
+<link rel="stylesheet" href="carta.css">
+<main data-pagefind-ignore>
+<header><span>POSTA PRIVATA</span><i>✦</i><span>2027</span></header>
+<div id="sobre" aria-hidden="true"><div class="papel">Per te</div><div class="frente"></div><div class="solapa"></div><div class="sello">✦</div></div>
+<section id="inicio"><h1>Una lettera per te</h1><p id="aviso" role="status">Escanea el sobre de tu agenda para abrir tu carta.</p></section>
+<section id="espera" hidden>
+<h1>Ancora un po’</h1><p id="pista"></p>
+<div id="reloj" role="timer"><span><b>00</b>días</span><span><b>00</b>horas</span><span><b>00</b>min</span><span><b>00</b>seg</span></div>
+<p class="fecha">Se abre el <time></time><br>a medianoche en Turín.</p>
+</section>
+<section id="listo" hidden><h1>È arrivata!</h1><p>Ya puedes abrir tu carta.</p><button id="abrir">Abrir el sobre</button><p id="fallo" role="status"></p></section>
+<article hidden><time></time><h1 tabindex="-1"></h1><div id="texto"></div><div class="estrella">✦</div></article>
+<button hidden id="cerrar">Guardar la carta</button>
+</main><script src="carta.js"></script></html>
