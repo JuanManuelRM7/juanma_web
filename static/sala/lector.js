@@ -54,7 +54,7 @@ async function openCard(input){
   closeCard();
   const turn=request;
   try{
-    const match=/^([1-6])\.([\w-]{43})$/.exec(input.trim().split('#').pop());
+    const match=/^([1-7])\.([\w-]{43})$/.exec(input.trim().split('#').pop());
     if(!match)throw Error();
     const [,id,k]=match;
     const key=await crypto.subtle.importKey('raw',unpack(k),'AES-GCM',false,['decrypt']);
