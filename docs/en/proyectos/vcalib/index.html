@@ -11,14 +11,14 @@
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
 <title>vcalib: differentiable calibration filters for RF-DETR under illumination shift · Juan Manuel Ruiz Muñoz</title>
 
-<meta name="description" content="A ~2 KB filter, fitted label-free in minutes on a CPU, gives a frozen detector back the activations and the mAP it loses when the lighting changes." />
+<meta name="description" content="Research in progress: a ~2 KB filter, fitted label-free in minutes on a CPU, that aims to give a frozen detector back what it loses when the lighting changes. Preliminary results on 6 real scenes." />
 <meta name="author" content="Juan Manuel Ruiz Muñoz" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://juanmanuel.petrer.eu/en/proyectos/vcalib/" />
 
 
 <meta property="og:title" content="vcalib: differentiable calibration filters for RF-DETR under illumination shift" />
-<meta property="og:description" content="A ~2 KB filter, fitted label-free in minutes on a CPU, gives a frozen detector back the activations and the mAP it loses when the lighting changes." />
+<meta property="og:description" content="Research in progress: a ~2 KB filter, fitted label-free in minutes on a CPU, that aims to give a frozen detector back what it loses when the lighting changes. Preliminary results on 6 real scenes." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://juanmanuel.petrer.eu/en/proyectos/vcalib/" />
 <meta property="og:image" content="https://juanmanuel.petrer.eu/og/vcalib.png" />
@@ -38,7 +38,7 @@
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="vcalib: differentiable calibration filters for RF-DETR under illumination shift" />
-<meta name="twitter:description" content="A ~2 KB filter, fitted label-free in minutes on a CPU, gives a frozen detector back the activations and the mAP it loses when the lighting changes." />
+<meta name="twitter:description" content="Research in progress: a ~2 KB filter, fitted label-free in minutes on a CPU, that aims to give a frozen detector back what it loses when the lighting changes. Preliminary results on 6 real scenes." />
 <meta name="twitter:image" content="https://juanmanuel.petrer.eu/og/vcalib.png" />
 
 
@@ -48,7 +48,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "vcalib: differentiable calibration filters for RF-DETR under illumination shift",
-  "description": "A ~2 KB filter, fitted label-free in minutes on a CPU, gives a frozen detector back the activations and the mAP it loses when the lighting changes.",
+  "description": "Research in progress: a ~2 KB filter, fitted label-free in minutes on a CPU, that aims to give a frozen detector back what it loses when the lighting changes. Preliminary results on 6 real scenes.",
   "image": "https:\/\/juanmanuel.petrer.eu\/og\/vcalib.png",
   "inLanguage": "en",
   "author": {
@@ -156,12 +156,12 @@
 
     <p class="page-head__kicker">Case study</p>
     <h1>vcalib: differentiable calibration filters for RF-DETR under illumination shift</h1>
-    <p class="page-head__lead">A ~2 KB filter, fitted label-free in minutes on a CPU, gives a frozen detector back the activations and the mAP it loses when the lighting changes.</p>
+    <p class="page-head__lead">Research in progress: a ~2 KB filter, fitted label-free in minutes on a CPU, that aims to give a frozen detector back what it loses when the lighting changes. Preliminary results on 6 real scenes.</p>
   </header>
   
   <div class="wrap">
     <ul class="figures" aria-label="Results">
-      <li class="figure"><span class="figure__v">35.9%</span><span class="figure__l">less activation distance on 6 real held-out scenes</span></li><li class="figure"><span class="figure__v">20.4%</span><span class="figure__l">recovery of the detection outputs, improving on every scene</span></li><li class="figure"><span class="figure__v">0.580</span><span class="figure__l">AP@[.5:.95] with the filter, vs 0.544 reference and 0.377 under the shift</span></li><li class="figure"><span class="figure__v">~2 KB</span><span class="figure__l">filter; ~3.5 min to fit on a laptop CPU</span></li>
+      <li class="figure"><span class="figure__v">35.9%</span><span class="figure__l">less activation distance on 6 real held-out scenes</span></li><li class="figure"><span class="figure__v">20.4%</span><span class="figure__l">recovery of the detection outputs, improving on every scene</span></li><li class="figure"><span class="figure__v">0.580</span><span class="figure__l">AP@[.5:.95] with the filter, vs 0.544 reference and 0.377 under the shift (6 scenes, SAM3 pseudo-labels)</span></li><li class="figure"><span class="figure__v">~2 KB</span><span class="figure__l">filter; ~3.5 min to fit on a laptop CPU</span></li>
     </ul>
   </div>
   
@@ -181,7 +181,7 @@
     <li><a href="#results-on-real-captured-pairs">Results on real captured pairs</a></li>
     <li><a href="#does-it-recover-detection-not-just-activations">Does it recover detection, not just activations?</a></li>
     <li><a href="#the-200-configuration-sweep">The 200-configuration sweep</a></li>
-    <li><a href="#what-is-proven-and-what-is-next">What is proven and what is next</a></li>
+    <li><a href="#what-has-been-measured-and-what-is-next">What has been measured and what is next</a></li>
     <li><a href="#how-it-is-built">How it is built</a></li>
   </ul>
 </nav></nav>
@@ -365,8 +365,8 @@
 <li><strong>The signal generalizes across shift levels.</strong> <code>level_1 → level_3</code> gives slightly lower numbers with the same ranking.</li>
 </ul>
 <p>Best sweep configuration: <code>spatial_tone_curve</code> (P=8, K=3) on <code>projector</code>, 30.7% reduction; <code>lut_3d</code> (N=9) reaches 29.6%.</p>
-<h2 id="what-is-proven-and-what-is-next">What is proven and what is next</h2>
-<p><strong>Proven.</strong> A tiny, label-free filter pulls a frozen detector&rsquo;s internal representations back toward the reference condition (35.9% on real held-out pairs). The effect reaches the detection head (20.4%) and the mAP against independent pseudo-ground-truth. And it is cheap: thousands of parameters, minutes on a CPU, zero retraining.</p>
+<h2 id="what-has-been-measured-and-what-is-next">What has been measured and what is next</h2>
+<p><strong>Measured so far, on 6 scenes.</strong> A tiny, label-free filter pulls a frozen detector&rsquo;s internal representations back toward the reference condition (35.9% on real held-out pairs). The effect reaches the detection head (20.4%) and the mAP against independent pseudo-ground-truth. And it is cheap: thousands of parameters, minutes on a CPU, zero retraining.</p>
 <p><strong>Next milestone.</strong> mAP against human ground truth with a full retrain as the upper bound; confirming that one filter fitted once per environment holds across a whole stream of frames, not just isolated pairs; and an edge-deploy CLI that turns &ldquo;fit and swap a filter&rdquo; into a single command.</p>
 <h2 id="how-it-is-built">How it is built</h2>
 <ul>
@@ -389,7 +389,7 @@
       <div class="facts ticks">
         <dl>
           <div><dt>Role</dt><dd>Author · research and development</dd></div>
-          <div><dt>Period</dt><dd>June – July 2026</dd></div>
+          <div><dt>Period</dt><dd>Since June 2026, ongoing</dd></div>
           <div><dt>Organization</dt><dd>Personal project, open source</dd></div>
           <div><dt>Stack</dt><dd class="stack" style="color: var(--color-ink)"><span>PyTorch</span><span>RF-DETR</span><span>SAM3</span><span>LibreYOLO</span><span>uv</span><span>pytest</span></dd></div>
         </dl>
@@ -415,7 +415,7 @@
     <li><a href="#results-on-real-captured-pairs">Results on real captured pairs</a></li>
     <li><a href="#does-it-recover-detection-not-just-activations">Does it recover detection, not just activations?</a></li>
     <li><a href="#the-200-configuration-sweep">The 200-configuration sweep</a></li>
-    <li><a href="#what-is-proven-and-what-is-next">What is proven and what is next</a></li>
+    <li><a href="#what-has-been-measured-and-what-is-next">What has been measured and what is next</a></li>
     <li><a href="#how-it-is-built">How it is built</a></li>
   </ul>
 </nav>
@@ -1003,7 +1003,7 @@ window.__terminalData = {
   byLang: {
     "es": {
       headline: "ML Engineer · Computer Vision \u0026 LLMs",
-      whoami: "Físico con formación avanzada en Matemáticas, especializado en ingeniería de Machine Learning y Computer Vision. Llevo modelos de visión y lenguaje a producción real: del dato al despliegue con Docker, vLLM y MLflow. Me interesa entender los modelos a fondo, no solo entrenarlos. Cuando no estoy entrenando modelos, escribo sobre física, caos y meteorología en este blog.",
+      whoami: "Físico con formación avanzada en Matemáticas, especializado en ingeniería de Machine Learning y Computer Vision. Llevo modelos de visión y lenguaje a producción real: del dato al despliegue en las máquinas del cliente, con ONNX, TensorRT, vLLM y MLflow. Me interesa entender los modelos a fondo, no solo entrenarlos. Cuando no estoy entrenando modelos, escribo sobre física, caos y meteorología en este blog.",
       projectsUrl: "/proyectos/",
       projects: [
         { title: "vcalib: filtros de calibración para RF-DETR bajo cambios de iluminación", tech: "PyTorch · RF-DETR · SAM3" },
@@ -1018,14 +1018,14 @@ window.__terminalData = {
       ],
       skills: [
         { name: "LLMs \u0026 NLP", items: "Fine-tuning (LoRA) · LLaMA-Factory · RAG · Transformers · vLLM · Ollama · Embeddings y búsqueda semántica · ChromaDB · FAISS · Prompt engineering" },
-        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Modelos generativos · Detección y segmentación" },
-        { name: "Lenguajes y análisis", items: "Python · NumPy · Pandas · scikit-learn · Matplotlib · C++ (lectura y especificación) · R · Análisis estadístico · LaTeX" },
-        { name: "MLOps y herramientas", items: "Docker · MLflow · TensorBoard · Git y GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
+        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Detección y segmentación" },
+        { name: "Lenguajes y análisis", items: "Python · SQL · NumPy · Pandas · scikit-learn · Matplotlib · C++ (lectura y especificación) · R · Análisis estadístico · LaTeX" },
+        { name: "MLOps y herramientas", items: "ONNX · TensorRT · Cuantización de modelos · Docker · MLflow · TensorBoard · Git y GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
       ],
     },
     "en": {
       headline: "ML Engineer · Computer Vision \u0026 LLMs",
-      whoami: "Physicist with a strong mathematics background, specialized in Machine Learning and Computer Vision engineering. I take vision and language models to real production: from data to deployment with Docker, vLLM and MLflow. I care about understanding models deeply, not just training them. When I am not training models, I write about physics, chaos and meteorology on this blog.",
+      whoami: "Physicist with a strong mathematics background, specialized in Machine Learning and Computer Vision engineering. I take vision and language models to real production: from data to deployment on the client's machines, with ONNX, TensorRT, vLLM and MLflow. I care about understanding models deeply, not just training them. When I am not training models, I write about physics, chaos and meteorology on this blog.",
       projectsUrl: "/en/proyectos/",
       projects: [
         { title: "vcalib: calibration filters for RF-DETR under illumination shift", tech: "PyTorch · RF-DETR · SAM3" },
@@ -1040,9 +1040,9 @@ window.__terminalData = {
       ],
       skills: [
         { name: "LLMs \u0026 NLP", items: "Fine-tuning (LoRA) · LLaMA-Factory · RAG · Transformers · vLLM · Ollama · Embeddings \u0026 semantic search · ChromaDB · FAISS · Prompt engineering" },
-        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Generative models · Detection \u0026 segmentation" },
-        { name: "Languages \u0026 analysis", items: "Python · NumPy · Pandas · scikit-learn · Matplotlib · C++ (reading \u0026 specs) · R · Statistical analysis · LaTeX" },
-        { name: "MLOps \u0026 tools", items: "Docker · MLflow · TensorBoard · Git \u0026 GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
+        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Detection \u0026 segmentation" },
+        { name: "Languages \u0026 analysis", items: "Python · SQL · NumPy · Pandas · scikit-learn · Matplotlib · C++ (reading \u0026 specs) · R · Statistical analysis · LaTeX" },
+        { name: "MLOps \u0026 tools", items: "ONNX · TensorRT · Model quantization · Docker · MLflow · TensorBoard · Git \u0026 GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
       ],
     },
   },

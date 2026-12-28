@@ -163,12 +163,12 @@
     
   </a>
   <div class="feature__body">
-    <p class="status"><span class="dot dot--off" aria-hidden="true"></span><span data-i18n="status_active">Active</span></p>
+    <p class="status"><span class="dot dot--off" aria-hidden="true"></span><span data-i18n="status_development">In development</span></p>
     <h3><a href="/en/proyectos/vcalib/" data-i18n="proj_title_vcalib">vcalib: calibration filters for RF-DETR under illumination shift</a></h3>
-    <p data-i18n="proj_desc_vcalib">A ~2 KB differentiable filter that undoes an illumination shift before the image reaches a frozen detector. No retraining, no labels, minutes on a CPU.</p>
+    <p data-i18n="proj_desc_vcalib">Research in progress: a ~2 KB differentiable filter that aims to undo an illumination shift before the image reaches a frozen detector, without retraining it. Fitted without labels, in minutes, on a CPU.</p>
     
     <ul class="measures">
-      <li><span data-i18n="proj_metric_vcalib_1">35.9% activation recovery on real held-out image pairs</span></li><li><span data-i18n="proj_metric_vcalib_2">Closes the AP gap on level_2 (SAM3 pseudo-GT)</span></li><li><span data-i18n="proj_metric_vcalib_3">~3.5 min to fit on a laptop CPU</span></li>
+      <li><span data-i18n="proj_metric_vcalib_1">35.9% activation recovery on real held-out image pairs</span></li><li><span data-i18n="proj_metric_vcalib_2">First AP results on 6 scenes, against SAM3 pseudo-labels</span></li><li><span data-i18n="proj_metric_vcalib_3">~3.5 min to fit on a laptop CPU</span></li>
     </ul>
     
     <div class="stack"><span>PyTorch</span><span>RF-DETR</span><span>SAM3</span><span>uv</span></div>
@@ -227,9 +227,9 @@
 <div class="ledger__row" role="row">
   <div role="cell">
     <h3><span data-i18n="proj_title_inspeccion-neumaticos">Industrial tire inspection with vision models and multimodal OCR</span></h3>
-    <p data-i18n="proj_desc_inspeccion-neumaticos">Detection and segmentation (CNNs, ViT, YOLO, RF-DETR) for inspection and defect detection, plus sidewall reading with a LoRA-tuned GLM-OCR, in production at VRAIA. Served with vLLM and Docker.</p>
+    <p data-i18n="proj_desc_inspeccion-neumaticos">Detection and segmentation (CNNs, ViT, YOLO, RF-DETR) for inspection and defect detection, plus sidewall reading with a LoRA-tuned GLM-OCR, in production at VRAIA. Models run on-premise, on the client&#39;s machines.</p>
   </div>
-  <span role="cell" class="ledger__cap">PyTorch · RF-DETR · GLM-OCR · LoRA · vLLM · Docker</span>
+  <span role="cell" class="ledger__cap">PyTorch · RF-DETR · GLM-OCR · LoRA · vLLM · TensorRT</span>
   <span role="cell" class="ledger__state"><span class="dot" aria-hidden="true"></span><span data-i18n="status_production">In production</span></span>
   <span role="cell" class="ledger__go">
     
@@ -935,7 +935,7 @@ window.__terminalData = {
   byLang: {
     "es": {
       headline: "ML Engineer · Computer Vision \u0026 LLMs",
-      whoami: "Físico con formación avanzada en Matemáticas, especializado en ingeniería de Machine Learning y Computer Vision. Llevo modelos de visión y lenguaje a producción real: del dato al despliegue con Docker, vLLM y MLflow. Me interesa entender los modelos a fondo, no solo entrenarlos. Cuando no estoy entrenando modelos, escribo sobre física, caos y meteorología en este blog.",
+      whoami: "Físico con formación avanzada en Matemáticas, especializado en ingeniería de Machine Learning y Computer Vision. Llevo modelos de visión y lenguaje a producción real: del dato al despliegue en las máquinas del cliente, con ONNX, TensorRT, vLLM y MLflow. Me interesa entender los modelos a fondo, no solo entrenarlos. Cuando no estoy entrenando modelos, escribo sobre física, caos y meteorología en este blog.",
       projectsUrl: "/proyectos/",
       projects: [
         { title: "vcalib: filtros de calibración para RF-DETR bajo cambios de iluminación", tech: "PyTorch · RF-DETR · SAM3" },
@@ -950,14 +950,14 @@ window.__terminalData = {
       ],
       skills: [
         { name: "LLMs \u0026 NLP", items: "Fine-tuning (LoRA) · LLaMA-Factory · RAG · Transformers · vLLM · Ollama · Embeddings y búsqueda semántica · ChromaDB · FAISS · Prompt engineering" },
-        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Modelos generativos · Detección y segmentación" },
-        { name: "Lenguajes y análisis", items: "Python · NumPy · Pandas · scikit-learn · Matplotlib · C++ (lectura y especificación) · R · Análisis estadístico · LaTeX" },
-        { name: "MLOps y herramientas", items: "Docker · MLflow · TensorBoard · Git y GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
+        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Detección y segmentación" },
+        { name: "Lenguajes y análisis", items: "Python · SQL · NumPy · Pandas · scikit-learn · Matplotlib · C++ (lectura y especificación) · R · Análisis estadístico · LaTeX" },
+        { name: "MLOps y herramientas", items: "ONNX · TensorRT · Cuantización de modelos · Docker · MLflow · TensorBoard · Git y GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
       ],
     },
     "en": {
       headline: "ML Engineer · Computer Vision \u0026 LLMs",
-      whoami: "Physicist with a strong mathematics background, specialized in Machine Learning and Computer Vision engineering. I take vision and language models to real production: from data to deployment with Docker, vLLM and MLflow. I care about understanding models deeply, not just training them. When I am not training models, I write about physics, chaos and meteorology on this blog.",
+      whoami: "Physicist with a strong mathematics background, specialized in Machine Learning and Computer Vision engineering. I take vision and language models to real production: from data to deployment on the client's machines, with ONNX, TensorRT, vLLM and MLflow. I care about understanding models deeply, not just training them. When I am not training models, I write about physics, chaos and meteorology on this blog.",
       projectsUrl: "/en/proyectos/",
       projects: [
         { title: "vcalib: calibration filters for RF-DETR under illumination shift", tech: "PyTorch · RF-DETR · SAM3" },
@@ -972,9 +972,9 @@ window.__terminalData = {
       ],
       skills: [
         { name: "LLMs \u0026 NLP", items: "Fine-tuning (LoRA) · LLaMA-Factory · RAG · Transformers · vLLM · Ollama · Embeddings \u0026 semantic search · ChromaDB · FAISS · Prompt engineering" },
-        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Generative models · Detection \u0026 segmentation" },
-        { name: "Languages \u0026 analysis", items: "Python · NumPy · Pandas · scikit-learn · Matplotlib · C++ (reading \u0026 specs) · R · Statistical analysis · LaTeX" },
-        { name: "MLOps \u0026 tools", items: "Docker · MLflow · TensorBoard · Git \u0026 GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
+        { name: "Computer Vision", items: "PyTorch · TensorFlow · Keras · OpenCV · CNNs · Vision Transformers · YOLO · RF-DETR · Detection \u0026 segmentation" },
+        { name: "Languages \u0026 analysis", items: "Python · SQL · NumPy · Pandas · scikit-learn · Matplotlib · C++ (reading \u0026 specs) · R · Statistical analysis · LaTeX" },
+        { name: "MLOps \u0026 tools", items: "ONNX · TensorRT · Model quantization · Docker · MLflow · TensorBoard · Git \u0026 GitHub · AWS (Cloud Technical Essentials) · Linux / SSH · uv · Jupyter" },
       ],
     },
   },

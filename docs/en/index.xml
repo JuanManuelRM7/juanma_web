@@ -3,7 +3,7 @@
   <channel>
     <title>Juan Manuel Ruiz Muñoz – ML Engineer · Computer Vision &amp; LLMs</title>
     <link>https://juanmanuel.petrer.eu/en/</link>
-    <description>ML Engineer specialized in Computer Vision and LLMs: industrial defect detection, LoRA-tuned multimodal OCR and RAG systems in production. Physicist with a strong mathematics background. Projects, publications and blog of Juan Manuel Ruiz Muñoz.</description>
+    <description>ML Engineer specialized in Computer Vision and LLMs: defect detection and multimodal OCR in production for industrial inspection, plus research on LLMs and RAG. Physicist with a strong mathematics background. Projects, publications and blog of Juan Manuel Ruiz Muñoz.</description>
     <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
@@ -27,7 +27,7 @@
       <link>https://juanmanuel.petrer.eu/en/proyectos/vcalib/</link>
       <pubDate>Sat, 04 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://juanmanuel.petrer.eu/en/proyectos/vcalib/</guid>
-      <description>A ~2 KB filter, fitted label-free in minutes on a CPU, gives a frozen detector back the activations and the mAP it loses when the lighting changes.</description>
+      <description>Research in progress: a ~2 KB filter, fitted label-free in minutes on a CPU, that aims to give a frozen detector back what it loses when the lighting changes. Preliminary results on 6 real scenes.</description>
     </item>
     <item>
       <title>Misinformation detection in fiction works with LLM-generated ontologies</title>
