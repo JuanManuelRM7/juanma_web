@@ -123,7 +123,7 @@ languages:
             details: |1-
                 I take **detection and segmentation** models (CNNs, ViT, YOLO, RF-DETR) for industrial tire inspection and **defect detection**, and a **multimodal OCR** (GLM-OCR), to production: mAP@50:95 of 0.83 on multi-class segmentation and 98.56% exact match reading sidewalls, in internal evaluation. Everything runs on-premise, on the client's machines.
 
-                I write about this work in [OCR in extreme conditions](/blog/ocr-industrial-glm-ocr/) and [CNNs vs Vision Transformers](/blog/cnn-vs-vision-transformers-inspeccion-industrial/).
+                I write about these topics in [OCR in extreme conditions](/blog/ocr-industrial-glm-ocr/) and [CNNs vs Vision Transformers](/blog/cnn-vs-vision-transformers-inspeccion-industrial/).
             tags: ["PyTorch", "Vision Transformers", "YOLO", "RF-DETR", "GLM-OCR", "LoRA", "LLaMA-Factory", "vLLM", "ONNX", "TensorRT", "MLflow", "Docker", "C++"]
             highlights:
               - "Design and training of **classification, detection and segmentation** models (CNNs, Vision Transformers, YOLO, RF-DETR) for industrial tire inspection and **defect detection**: **mAP@50:95 of 0.83** on multi-class segmentation over in-house datasets of thousands of images."
@@ -443,7 +443,7 @@ params:
         details: |1-
             Llevo a producción modelos de **detección y segmentación** (CNNs, ViT, YOLO, RF-DETR) para inspección industrial de neumáticos y **detección de defectos**, y un **OCR multimodal** (GLM-OCR): mAP@50:95 de 0,83 en segmentación multiclase y 98,56 % de exact match leyendo flancos, en evaluación interna. Todo se ejecuta en local, en las máquinas del cliente.
 
-            Escribo sobre este trabajo en [OCR en condiciones extremas](/blog/ocr-industrial-glm-ocr/) y [CNNs vs Vision Transformers](/blog/cnn-vs-vision-transformers-inspeccion-industrial/).
+            Escribo sobre estos temas en [OCR en condiciones extremas](/blog/ocr-industrial-glm-ocr/) y [CNNs vs Vision Transformers](/blog/cnn-vs-vision-transformers-inspeccion-industrial/).
         tags: ["PyTorch", "Vision Transformers", "YOLO", "RF-DETR", "GLM-OCR", "LoRA", "LLaMA-Factory", "vLLM", "ONNX", "TensorRT", "MLflow", "Docker", "C++"]
         highlights:
           - "Diseño y entrenamiento de modelos de **clasificación, detección y segmentación** (CNNs, Vision Transformers, YOLO, RF-DETR) para inspección industrial de neumáticos y **detección de defectos**: **mAP@50:95 de 0,83** en segmentación multiclase sobre datasets propios de miles de imágenes."
