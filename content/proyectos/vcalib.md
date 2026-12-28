@@ -1,9 +1,9 @@
 ---
 title: "vcalib: filtros de calibración diferenciables para RF-DETR bajo cambios de iluminación"
-description: "Un filtro de ~2 KB, ajustado sin etiquetas en minutos sobre CPU, devuelve a un detector congelado las activaciones y el mAP que pierde cuando cambia la luz."
+description: "Investigación en curso: un filtro de ~2 KB, ajustado sin etiquetas en minutos sobre CPU, que busca devolver a un detector congelado lo que pierde cuando cambia la luz. Resultados preliminares en 6 escenas reales."
 date: 2026-07-04
 role: "Autor · investigación y desarrollo"
-period: "Junio – julio 2026"
+period: "Desde junio de 2026, en curso"
 org: "Proyecto personal, open source"
 stack: [PyTorch, RF-DETR, SAM3, LibreYOLO, uv, pytest]
 links:
@@ -14,7 +14,7 @@ metrics:
   - value: "20,4 %"
     label: "de recuperación de las salidas de detección, mejorando en todas las escenas"
   - value: "0,580"
-    label: "AP@[.5:.95] con filtro, frente a 0,544 de referencia y 0,377 con el cambio de luz"
+    label: "AP@[.5:.95] con filtro, frente a 0,544 de referencia y 0,377 con el cambio de luz (6 escenas, pseudo-etiquetas de SAM3)"
   - value: "~2 KB"
     label: "de filtro; ~3,5 min de ajuste en la CPU de un portátil"
 tags: ["computer vision", "RF-DETR", "domain shift", "PyTorch"]
@@ -100,9 +100,9 @@ Antes de los pares reales, un barrido sintético de 200 configuraciones (filtro 
 
 Mejor configuración del barrido: `spatial_tone_curve` (P=8, K=3) sobre `projector`, con un 30,7 % de reducción; `lut_3d` (N=9) queda en 29,6 %.
 
-## Qué está demostrado y qué falta
+## Qué hay medido y qué falta
 
-**Demostrado.** Un filtro diminuto y sin etiquetas devuelve las representaciones internas de un detector congelado hacia la condición de referencia (35,9 % en pares reales held-out). El efecto llega a la cabeza de detección (20,4 %) y al mAP frente a pseudo-ground-truth independiente. Y es barato: miles de parámetros, minutos en CPU, cero reentrenamiento.
+**Medido hasta ahora, en 6 escenas.** Un filtro diminuto y sin etiquetas devuelve las representaciones internas de un detector congelado hacia la condición de referencia (35,9 % en pares reales held-out). El efecto llega a la cabeza de detección (20,4 %) y al mAP frente a pseudo-ground-truth independiente. Y es barato: miles de parámetros, minutos en CPU, cero reentrenamiento.
 
 **Siguiente hito.** mAP frente a ground truth humano con un reentrenamiento completo como cota superior; confirmar que un filtro ajustado una vez por entorno aguanta un flujo entero de frames, no solo pares sueltos; y un CLI de despliegue edge que convierta «ajustar y cambiar un filtro» en un solo comando.
 

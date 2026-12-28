@@ -20,7 +20,7 @@ languages:
     weight: 2
     params:
       title: Juan Manuel Ruiz Muñoz – ML Engineer · Computer Vision & LLMs
-      description: "ML Engineer specialized in Computer Vision and LLMs: industrial defect detection, LoRA-tuned multimodal OCR and RAG systems in production. Physicist with a strong mathematics background. Projects, publications and blog of Juan Manuel Ruiz Muñoz."
+      description: "ML Engineer specialized in Computer Vision and LLMs: defect detection and multimodal OCR in production for industrial inspection, plus research on LLMs and RAG. Physicist with a strong mathematics background. Projects, publications and blog of Juan Manuel Ruiz Muñoz."
       profile:
         name: "Juan Manuel Ruiz Muñoz"
         short_name: "Juan Manuel"
@@ -29,16 +29,16 @@ languages:
         photo: profile.png
         position: "ML Engineer · Computer Vision & LLMs"
       hero:
-        value: "I take vision and language models from research to production: detection and segmentation for industrial inspection, LoRA-tuned multimodal OCR and RAG systems. Trained as a physicist with a strong mathematics background, I care about understanding why a model works before shipping it."
+        value: "I take vision and language models from research to production: detection and segmentation for industrial inspection and LoRA-tuned multimodal OCR, running on the client's own machines. Before that, I did research on LLMs and RAG. Trained as a physicist with a strong mathematics background, I care about understanding why a model works before shipping it."
         metrics:
           - value: "0.83"
-            label: "mAP@50:95 on multi-class segmentation, in production"
+            label: "mAP@50:95 on multi-class segmentation, on in-house datasets"
           - value: "98.56%"
-            label: "exact match of a multimodal OCR (GLM-OCR + LoRA) in production"
+            label: "exact match in internal evaluation of a multimodal OCR (GLM-OCR + LoRA) that is in production"
           - value: "DCAI'25"
             label: "paper on misinformation detection with LLMs and RAG"
           - value: "35.9%"
-            label: "activation recovery with a ~2 KB calibration filter (vcalib)"
+            label: "activation recovery with a ~2 KB calibration filter (vcalib, preliminary result)"
       skill:
         title: Skills
         panelId: skill-panel
@@ -70,13 +70,13 @@ languages:
               - "Vision Transformers"
               - "YOLO"
               - "RF-DETR"
-              - "Generative models"
               - "Detection & segmentation"
           - key: lang
             name: "Languages & analysis"
             chip: tertiary
             items:
               - "Python"
+              - "SQL"
               - "NumPy"
               - "Pandas"
               - "scikit-learn"
@@ -89,6 +89,9 @@ languages:
             name: "MLOps & tools"
             chip: secondary
             items:
+              - "ONNX"
+              - "TensorRT"
+              - "Model quantization"
               - "Docker"
               - "MLflow"
               - "TensorBoard"
@@ -105,7 +108,7 @@ languages:
       aboutme:
         title: About me
         icon: fas fa-user
-        description: "Physicist with a strong mathematics background, specialized in Machine Learning and Computer Vision engineering. I take vision and language models to real production: from data to deployment with Docker, vLLM and MLflow. I care about understanding models deeply, not just training them. When I am not training models, I write about physics, chaos and meteorology on this blog."
+        description: "Physicist with a strong mathematics background, specialized in Machine Learning and Computer Vision engineering. I take vision and language models to real production: from data to deployment on the client's machines, with ONNX, TensorRT, vLLM and MLflow. I care about understanding models deeply, not just training them. When I am not training models, I write about physics, chaos and meteorology on this blog."
       experience:
         title: Experience
         icon: fas fa-briefcase
@@ -118,17 +121,20 @@ languages:
             company: VRAIA Corp.
             url: "https://vraia.com/"
             details: |1-
-                I take **detection and segmentation** models (CNNs, ViT, YOLO, RF-DETR) for industrial tire inspection and **defect detection**, and a **multimodal OCR** (GLM-OCR), to production: mAP@50:95 of 0.83 on multi-class segmentation and 98.56% exact match reading sidewalls.
+                I take **detection and segmentation** models (CNNs, ViT, YOLO, RF-DETR) for industrial tire inspection and **defect detection**, and a **multimodal OCR** (GLM-OCR), to production: mAP@50:95 of 0.83 on multi-class segmentation and 98.56% exact match reading sidewalls, in internal evaluation. Everything runs on-premise, on the client's machines.
 
                 I write about this work in [OCR in extreme conditions](/blog/ocr-industrial-glm-ocr/) and [CNNs vs Vision Transformers](/blog/cnn-vs-vision-transformers-inspeccion-industrial/).
-            tags: ["PyTorch", "Vision Transformers", "YOLO", "RF-DETR", "GLM-OCR", "LoRA", "LLaMA-Factory", "vLLM", "MLflow", "Docker", "C++"]
+            tags: ["PyTorch", "Vision Transformers", "YOLO", "RF-DETR", "GLM-OCR", "LoRA", "LLaMA-Factory", "vLLM", "ONNX", "TensorRT", "MLflow", "Docker", "C++"]
             highlights:
-              - "Design and training of **detection and segmentation** models (CNNs, Vision Transformers, YOLO, RF-DETR) for industrial tire inspection and **defect detection**: **mAP@50:95 of 0.83** on multi-class segmentation over in-house datasets of thousands of images."
-              - "Fine-tuning of a multimodal language model (**GLM-OCR**) with **LoRA** via LLaMA-Factory to read text on tire sidewalls: **98.56% exact match** in production; served with vLLM and Ollama."
-              - "**Synthetic defect generation** pipeline with generative models to enlarge scarce datasets and improve detection robustness."
+              - "Design and training of **classification, detection and segmentation** models (CNNs, Vision Transformers, YOLO, RF-DETR) for industrial tire inspection and **defect detection**: **mAP@50:95 of 0.83** on multi-class segmentation over in-house datasets of thousands of images."
+              - "**Multimodal OCR** for tire sidewalls, end to end: **LoRA** fine-tuning of **GLM-OCR** (LLaMA-Factory), a post-processing correction stage, and serving with vLLM and Ollama. **98.56% exact match** in internal evaluation, with consistent results in production."
+              - "Export to **ONNX and TensorRT** and **quantization** of the models to run them on-premise, on the client's machines."
+              - "**Validation of each release** against the version in production, on machines with different GPUs and drivers, before deployment; experiments tracked in **MLflow**."
+              - "Analysis of failures reported by the client: reproducing them, tracing the cause and assessing whether retraining is needed."
+              - "Diagnosis and mitigation of a **mask-collapse** failure on thin ring-shaped parts in a 7-class RF-DETR model, by re-weighting the mask loss."
               - "**Technical appraisal** with CNNs and Vision Transformers to compare products objectively and reproducibly from their structural and appearance parts."
-              - "**ETL** pipelines for extracting, transforming and augmenting visual datasets at industrial scale."
-              - "Deployment and monitoring with **Docker, MLflow and TensorBoard**; evaluation metrics (precision, recall, F1, mAP, IoU) for real-time validation; technical documentation and **algorithm specification in C++** for the client team."
+              - "Internal libraries and **ETL** pipelines to build, transform and augment visual datasets."
+              - "Technical documentation and **algorithm specification in C++** for integration by the client's engineering team."
           - position: Data Scientist & AI Researcher
             dates: June 2024 - June 2025
             start: "2024-06"
@@ -152,12 +158,12 @@ languages:
             company: Universidad Miguel Hernández — SCOLAb Group
             url: "https://seneca.umh.es/"
             details: |1-
-                I developed **Lagrangian methods** to automatically identify **atmospheric blocking** situations — the basis of my thesis and a publication in progress.
+                I developed **Lagrangian methods** to automatically identify **atmospheric blocking** situations — the basis of my thesis and a publication in preparation.
 
                 I tell the full story in [Atmospheric blocking, a Lagrangian view](/blog/tfg/).
             tags: ["Python", "Atmospheric Physics", "HYSPLIT", "ERA5", "DBSCAN"]
             highlights:
-              - "Development of **Lagrangian methods** for the automatic identification of **atmospheric blocking** situations, the basis of my thesis and of a publication in progress."
+              - "Development of **Lagrangian methods** for the automatic identification of **atmospheric blocking** situations, the basis of my thesis and of a publication in preparation."
               - "Collaboration on projects of the atmospheric physics group."
       education:
         title: Education
@@ -192,9 +198,9 @@ languages:
               post: "/blog/desinformacion-en-la-ficcion-ontologias-llm/"
           - id: lagrangian-blocking
             title: "A Lagrangian Method for the Identification of Atmospheric Blocking Situations"
-            venue: "Publication in progress based on the bachelor's thesis (University of Alicante · SCOLAb group, UMH)"
+            venue: "Publication in preparation based on the bachelor's thesis (University of Alicante · SCOLAb group, UMH)"
             status: development
-            status_label: "In progress"
+            status_label: "In preparation"
             links:
               repo: "https://github.com/juanmanuelruizm/TFG"
               post: "/blog/tfg/"
@@ -208,15 +214,15 @@ languages:
             cover: "images/proyectos/vcalib/money_shot_level2.jpg"
             featured: true
             title: "vcalib: calibration filters for RF-DETR under illumination shift"
-            description: "A ~2 KB differentiable filter that undoes an illumination shift before the image reaches a frozen detector. No retraining, no labels, minutes on a CPU."
+            description: "Research in progress: a ~2 KB differentiable filter that aims to undo an illumination shift before the image reaches a frozen detector, without retraining it. Fitted without labels, in minutes, on a CPU."
             metrics:
               - "35.9% activation recovery on real held-out image pairs"
-              - "Closes the AP gap on level_2 (SAM3 pseudo-GT)"
+              - "First AP results on 6 scenes, against SAM3 pseudo-labels"
               - "~3.5 min to fit on a laptop CPU"
             tech: [PyTorch, RF-DETR, SAM3, uv]
             icon: "fas fa-network-wired"
             color: "cyan"
-            status: active
+            status: development
             links:
               repo: "https://github.com/juanmanuelruizm/vcalib"
               case_study: "/en/proyectos/vcalib/"
@@ -243,11 +249,11 @@ languages:
           - id: inspeccion-neumaticos
             home: true
             title: "Industrial tire inspection with vision models and multimodal OCR"
-            description: "Detection and segmentation (CNNs, ViT, YOLO, RF-DETR) for inspection and defect detection, plus sidewall reading with a LoRA-tuned GLM-OCR, in production at VRAIA. Served with vLLM and Docker."
+            description: "Detection and segmentation (CNNs, ViT, YOLO, RF-DETR) for inspection and defect detection, plus sidewall reading with a LoRA-tuned GLM-OCR, in production at VRAIA. Models run on-premise, on the client's machines."
             metrics:
               - "mAP@50:95 of 0.83 on multi-class segmentation"
-              - "98.56% exact match on sidewall OCR"
-            tech: [PyTorch, RF-DETR, GLM-OCR, LoRA, vLLM, Docker]
+              - "98.56% exact match on sidewall OCR (internal evaluation)"
+            tech: [PyTorch, RF-DETR, GLM-OCR, LoRA, vLLM, TensorRT]
             icon: "fas fa-eye"
             color: "emerald"
             status: production
@@ -353,7 +359,7 @@ markup:
 params:
   title: Juan Manuel Ruiz Muñoz – ML Engineer · Computer Vision & LLMs
   author: Juan Manuel Ruiz Muñoz
-  description: "ML Engineer especializado en Computer Vision y LLMs: detección de defectos industriales, OCR multimodal con LoRA y sistemas RAG en producción. Físico con formación avanzada en Matemáticas. Proyectos, publicaciones y blog de Juan Manuel Ruiz Muñoz."
+  description: "ML Engineer especializado en Computer Vision y LLMs: detección de defectos y OCR multimodal en producción para inspección industrial, e investigación con LLMs y RAG. Físico con formación avanzada en Matemáticas. Proyectos, publicaciones y blog de Juan Manuel Ruiz Muñoz."
   copyright:
   theme:
     mainTheme: null
@@ -377,16 +383,16 @@ params:
     photo: profile.png
     position: "ML Engineer · Computer Vision & LLMs"
   hero:
-    value: "Llevo modelos de visión y lenguaje de la investigación a producción: detección y segmentación para inspección industrial, OCR multimodal ajustado con LoRA y sistemas RAG. Físico de formación, con base sólida en Matemáticas: me importa entender por qué funciona un modelo antes de desplegarlo."
+    value: "Llevo modelos de visión y lenguaje de la investigación a producción: detección y segmentación para inspección industrial y OCR multimodal ajustado con LoRA, funcionando en las máquinas del cliente. Antes investigué con LLMs y RAG. Físico de formación, con base sólida en Matemáticas: me importa entender por qué funciona un modelo antes de desplegarlo."
     metrics:
       - value: "0,83"
-        label: "mAP@50:95 en segmentación multiclase, en producción"
+        label: "mAP@50:95 en segmentación multiclase, sobre datasets propios"
       - value: "98,56 %"
-        label: "exact match de un OCR multimodal (GLM-OCR + LoRA) en producción"
+        label: "exact match en evaluación interna de un OCR multimodal (GLM-OCR + LoRA) que está en producción"
       - value: "DCAI'25"
         label: "paper sobre detección de desinformación con LLMs y RAG"
       - value: "35,9 %"
-        label: "recuperación de activaciones con un filtro de ~2 KB (vcalib)"
+        label: "recuperación de activaciones con un filtro de ~2 KB (vcalib, resultado preliminar)"
   certifications:
     title: Certificaciones
     list:
@@ -421,7 +427,7 @@ params:
   aboutme:
     title: Sobre mí
     icon: fas fa-user
-    description: "Físico con formación avanzada en Matemáticas, especializado en ingeniería de Machine Learning y Computer Vision. Llevo modelos de visión y lenguaje a producción real: del dato al despliegue con Docker, vLLM y MLflow. Me interesa entender los modelos a fondo, no solo entrenarlos. Cuando no estoy entrenando modelos, escribo sobre física, caos y meteorología en este blog."
+    description: "Físico con formación avanzada en Matemáticas, especializado en ingeniería de Machine Learning y Computer Vision. Llevo modelos de visión y lenguaje a producción real: del dato al despliegue en las máquinas del cliente, con ONNX, TensorRT, vLLM y MLflow. Me interesa entender los modelos a fondo, no solo entrenarlos. Cuando no estoy entrenando modelos, escribo sobre física, caos y meteorología en este blog."
   experience:
     title: Experiencia
     icon: fas fa-briefcase
@@ -435,17 +441,20 @@ params:
         company: VRAIA Corp.
         url: "https://vraia.com/"
         details: |1-
-            Llevo a producción modelos de **detección y segmentación** (CNNs, ViT, YOLO, RF-DETR) para inspección industrial de neumáticos y **detección de defectos**, y un **OCR multimodal** (GLM-OCR): mAP@50:95 de 0,83 en segmentación multiclase y 98,56 % de exact match leyendo flancos.
+            Llevo a producción modelos de **detección y segmentación** (CNNs, ViT, YOLO, RF-DETR) para inspección industrial de neumáticos y **detección de defectos**, y un **OCR multimodal** (GLM-OCR): mAP@50:95 de 0,83 en segmentación multiclase y 98,56 % de exact match leyendo flancos, en evaluación interna. Todo se ejecuta en local, en las máquinas del cliente.
 
             Escribo sobre este trabajo en [OCR en condiciones extremas](/blog/ocr-industrial-glm-ocr/) y [CNNs vs Vision Transformers](/blog/cnn-vs-vision-transformers-inspeccion-industrial/).
-        tags: ["PyTorch", "Vision Transformers", "YOLO", "RF-DETR", "GLM-OCR", "LoRA", "LLaMA-Factory", "vLLM", "MLflow", "Docker", "C++"]
+        tags: ["PyTorch", "Vision Transformers", "YOLO", "RF-DETR", "GLM-OCR", "LoRA", "LLaMA-Factory", "vLLM", "ONNX", "TensorRT", "MLflow", "Docker", "C++"]
         highlights:
-          - "Diseño y entrenamiento de modelos de **detección y segmentación** (CNNs, Vision Transformers, YOLO, RF-DETR) para inspección industrial de neumáticos y **detección de defectos**: **mAP@50:95 de 0,83** en segmentación multiclase sobre datasets propios de miles de imágenes."
-          - "Fine-tuning de un modelo de lenguaje multimodal (**GLM-OCR**) con **LoRA** vía LLaMA-Factory para leer texto en flancos de neumático: **98,56 % de exact match** en producción; serving con vLLM y Ollama."
-          - "Pipeline de **generación sintética de defectos** con modelos generativos para ampliar datasets escasos y mejorar la robustez de la detección."
+          - "Diseño y entrenamiento de modelos de **clasificación, detección y segmentación** (CNNs, Vision Transformers, YOLO, RF-DETR) para inspección industrial de neumáticos y **detección de defectos**: **mAP@50:95 de 0,83** en segmentación multiclase sobre datasets propios de miles de imágenes."
+          - "**OCR multimodal** para flancos de neumático, de principio a fin: fine-tuning de **GLM-OCR** con **LoRA** (LLaMA-Factory), etapa de corrección en posproceso y serving con vLLM y Ollama. **98,56 % de exact match** en evaluación interna, con resultados consistentes en producción."
+          - "Exportación a **ONNX y TensorRT** y **cuantización** de los modelos para ejecutarlos en local, en las máquinas del cliente."
+          - "**Validación de cada versión** frente a la que está en producción, en equipos con distintas GPU y drivers, antes de desplegarla; experimentos registrados en **MLflow**."
+          - "Análisis de los fallos que reporta el cliente: reproducirlos, buscar la causa y valorar si hace falta reentrenar."
+          - "Diagnóstico y mitigación de un **colapso de máscara** en piezas finas con forma de anillo en un RF-DETR de 7 clases, reponderando la pérdida de máscara."
           - "**Peritaje técnico** con CNNs y Vision Transformers para comparar productos de forma objetiva y reproducible a partir de sus partes estructurales y de apariencia."
-          - "Pipelines **ETL** de extracción, transformación y aumento de datasets visuales a escala industrial."
-          - "Despliegue y monitorización con **Docker, MLflow y TensorBoard**; métricas de evaluación (precision, recall, F1, mAP, IoU) para validación en tiempo real; documentación técnica y **especificación algorítmica en C++** para el equipo cliente."
+          - "Librerías internas y pipelines **ETL** para crear, transformar y aumentar datasets visuales."
+          - "Documentación técnica y **especificación algorítmica en C++** para que la integre el equipo de ingeniería del cliente."
       - position: Data Scientist & AI Researcher
         dates: Junio 2024 - Junio 2025
         start: "2024-06"
@@ -469,12 +478,12 @@ params:
         company: Universidad Miguel Hernández — Grupo SCOLAb
         url: "https://seneca.umh.es/"
         details: |1-
-            Desarrollé **métodos lagrangianos** para identificar automáticamente situaciones de **bloqueo atmosférico**: la base de mi TFG y de una publicación en desarrollo.
+            Desarrollé **métodos lagrangianos** para identificar automáticamente situaciones de **bloqueo atmosférico**: la base de mi TFG y de una publicación en preparación.
 
             Lo cuento en detalle en [Bloqueos atmosféricos, punto de vista lagrangiano](/blog/tfg/).
         tags: ["Python", "Física Atmosférica", "HYSPLIT", "ERA5", "DBSCAN"]
         highlights:
-          - "Desarrollo de **métodos lagrangianos** para la identificación automática de situaciones de **bloqueo atmosférico**, base del TFG y de una publicación en desarrollo."
+          - "Desarrollo de **métodos lagrangianos** para la identificación automática de situaciones de **bloqueo atmosférico**, base del TFG y de una publicación en preparación."
           - "Colaboración en proyectos del grupo de física atmosférica."
   education:
     title: Educación
@@ -510,9 +519,9 @@ params:
           post: "/blog/desinformacion-en-la-ficcion-ontologias-llm/"
       - id: lagrangian-blocking
         title: "A Lagrangian Method for the Identification of Atmospheric Blocking Situations"
-        venue: "Publicación en desarrollo a partir del TFG (Universidad de Alicante · Grupo SCOLAb, UMH)"
+        venue: "Publicación en preparación a partir del TFG (Universidad de Alicante · Grupo SCOLAb, UMH)"
         status: development
-        status_label: "En desarrollo"
+        status_label: "En preparación"
         links:
           repo: "https://github.com/juanmanuelruizm/TFG"
           post: "/blog/tfg/"
@@ -526,15 +535,15 @@ params:
         cover: "images/proyectos/vcalib/money_shot_level2.jpg"
         featured: true
         title: "vcalib: filtros de calibración para RF-DETR bajo cambios de iluminación"
-        description: "Un filtro diferenciable de ~2 KB que corrige el cambio de iluminación antes de que la imagen llegue a un detector congelado. Sin reentrenar, sin etiquetas, minutos en CPU."
+        description: "Investigación en curso: un filtro diferenciable de ~2 KB que busca corregir el cambio de iluminación antes de que la imagen llegue a un detector congelado, sin reentrenarlo. Se ajusta sin etiquetas, en minutos y en CPU."
         metrics:
           - "35,9 % de recuperación de activaciones en pares reales held-out"
-          - "Cierra el gap de AP en level_2 (pseudo-GT de SAM3)"
+          - "Primeros resultados de AP en 6 escenas, frente a pseudo-etiquetas de SAM3"
           - "~3,5 min de ajuste en la CPU de un portátil"
         tech: [PyTorch, RF-DETR, SAM3, uv]
         icon: "fas fa-network-wired"
         color: "cyan"
-        status: active
+        status: development
         links:
           repo: "https://github.com/juanmanuelruizm/vcalib"
           case_study: "/proyectos/vcalib/"
@@ -561,11 +570,11 @@ params:
       - id: inspeccion-neumaticos
         home: true
         title: "Inspección industrial de neumáticos con visión y OCR multimodal"
-        description: "Detección y segmentación (CNNs, ViT, YOLO, RF-DETR) para inspección y detección de defectos, y lectura de flancos con GLM-OCR ajustado con LoRA, en producción en VRAIA. Servido con vLLM y Docker."
+        description: "Detección y segmentación (CNNs, ViT, YOLO, RF-DETR) para inspección y detección de defectos, y lectura de flancos con GLM-OCR ajustado con LoRA, en producción en VRAIA. Los modelos se ejecutan en local, en las máquinas del cliente."
         metrics:
           - "mAP@50:95 de 0,83 en segmentación multiclase"
-          - "98,56 % de exact match en OCR sobre flancos"
-        tech: [PyTorch, RF-DETR, GLM-OCR, LoRA, vLLM, Docker]
+          - "98,56 % de exact match en OCR sobre flancos (evaluación interna)"
+        tech: [PyTorch, RF-DETR, GLM-OCR, LoRA, vLLM, TensorRT]
         icon: "fas fa-eye"
         color: "emerald"
         status: production
@@ -672,13 +681,13 @@ params:
           - "Vision Transformers"
           - "YOLO"
           - "RF-DETR"
-          - "Modelos generativos"
           - "Detección y segmentación"
       - key: lang
         name: "Lenguajes y análisis"
         chip: tertiary
         items:
           - "Python"
+          - "SQL"
           - "NumPy"
           - "Pandas"
           - "scikit-learn"
@@ -691,6 +700,9 @@ params:
         name: "MLOps y herramientas"
         chip: secondary
         items:
+          - "ONNX"
+          - "TensorRT"
+          - "Cuantización de modelos"
           - "Docker"
           - "MLflow"
           - "TensorBoard"

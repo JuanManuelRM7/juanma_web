@@ -69,7 +69,7 @@
 
 %----------PERFIL----------
 \section{Perfil}
-\small{ML Engineer con formación en Física y Matemáticas y más de dos años llevando modelos de Computer Vision y LLMs de la investigación a producción. Construyo sistemas de principio a fin (datos, entrenamiento, evaluación, despliegue) para inspección industrial, incluido un OCR multimodal ajustado con LoRA con un 98,56\,\% de exact match en producción. Rigor de formación: entiendo por qué funciona un modelo antes de desplegarlo. Publicación en DCAI'25.}
+\small{ML Engineer con formación en Física y Matemáticas y más de dos años y medio de experiencia en Computer Vision y LLMs. Cubro el ciclo completo en inspección industrial: datos, entrenamiento, evaluación y optimización con ONNX y TensorRT para las máquinas del cliente. He desarrollado un OCR multimodal, ajustado con LoRA, que está en producción. Rigor de formación: entiendo por qué funciona un modelo antes de desplegarlo. Publicación en DCAI'25.}
 
 %----------EXPERIENCIA----------
 \section{Experiencia profesional}
@@ -79,11 +79,12 @@
     {Vraia Corp.}{06/2025 -- Actualidad}
     {ML Engineer · Computer Vision \& LLMs}{Elche, Alicante}
     \resumeItemListStart
-      \resumeItem{Desarrollo de principio a fin de un \textbf{OCR multimodal} para leer flancos de neumático: fine-tuning de \textbf{GLM-OCR} con \textbf{LoRA} (LLaMA-Factory) en un servidor 2$\times$RTX 3090, etapa de corrección en post-procesado y serving con \textbf{vLLM}: \textbf{98,56\,\% de exact match en producción}.}
-      \resumeItem{Diseño y entrenamiento de modelos de \textbf{detección y segmentación} (CNNs, Vision Transformers, YOLO, RF-DETR) para inspección industrial de neumáticos y \textbf{detección de defectos}: \textbf{mAP@50:95 de 0,83} en segmentación multiclase sobre datasets propios de miles de imágenes.}
+      \resumeItem{Desarrollo de principio a fin de un \textbf{OCR multimodal} para leer flancos de neumático: fine-tuning de \textbf{GLM-OCR} con \textbf{LoRA} (LLaMA-Factory) en un servidor 2$\times$RTX 3090, etapa de corrección en posproceso y serving con \textbf{vLLM}: \textbf{98,56\,\% de exact match} en evaluación interna, con resultados consistentes en producción.}
+      \resumeItem{Diseño y entrenamiento de modelos de \textbf{clasificación, detección y segmentación} (CNNs, Vision Transformers, YOLO, RF-DETR) para inspección industrial de neumáticos y \textbf{detección de defectos}: \textbf{mAP@50:95 de 0,83} en segmentación multiclase sobre datasets propios de miles de imágenes.}
+      \resumeItem{Exportación a \textbf{ONNX y TensorRT} y \textbf{cuantización} para ejecutar los modelos en local, en las máquinas del cliente. Validación de cada versión frente a la de producción, con distintas GPU y drivers, antes de desplegarla.}
       \resumeItem{Diagnóstico y mitigación del colapso de máscara en piezas finas anulares en un modelo de segmentación \textbf{RF-DETR} de 7 clases (ventanas y persianas), reponderando la pérdida de máscara.}
-      \resumeItem{Pipeline de \textbf{generación sintética de defectos} con modelos generativos para ampliar clases escasas y mejorar la robustez de la detección.}
-      \resumeItem{\textbf{MLOps}: pipelines ETL y de aumento de datos visuales; despliegue y monitorización con \textbf{Docker, MLflow} y TensorBoard; protocolos de evaluación (precision, recall, F1, mAP, IoU); especificación algorítmica en \textbf{C++} para su integración por el equipo del cliente.}
+      \resumeItem{Análisis de los fallos que reporta el cliente: reproducirlos, buscar la causa y valorar si hace falta reentrenar.}
+      \resumeItem{Librerías internas y pipelines \textbf{ETL} para crear, transformar y aumentar datasets visuales; experimentos registrados en \textbf{MLflow}; especificación algorítmica en \textbf{C++} para su integración por el equipo del cliente.}
     \resumeItemListEnd
 
   \resumeSubheading
@@ -110,7 +111,7 @@
   \resumeProjectHeading
     {\textbf{vcalib} -- filtros de calibración para RF-DETR bajo cambios de iluminación}{\href{https://github.com/juanmanuelruizm/vcalib}{código abierto}}
     \resumeItemListStart
-      \resumeItem{Filtro diferenciable de pocos miles de parámetros que corrige el cambio de iluminación \textit{antes} de un detector congelado, sin reentrenar ni etiquetas. En 6 escenas reales no vistas en el ajuste, el \textbf{AP@[.5:.95] pasa de 0,377 a 0,580} con el filtro (0,544 en la condición de referencia), medido contra pseudo-ground-truth independiente de SAM\,3. Se ajusta en $\sim$3,5 min en la CPU de un portátil.}
+      \resumeItem{Investigación en curso. Filtro diferenciable de $\sim$2 KB que busca corregir el cambio de iluminación \textit{antes} de un detector congelado, para no tener que reentrenarlo. Se ajusta sin etiquetas, en minutos y en la CPU de un portátil.}
     \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -140,9 +141,9 @@
 \small
 \begin{tabularx}{\textwidth}{@{}p{1.21in}>{\raggedright\arraybackslash}X@{}}
   \textbf{LLMs \& NLP} & Fine-tuning LoRA (LLaMA-Factory), Transformers, RAG, vLLM, Ollama, BD vectoriales (ChromaDB, FAISS), multiagente \\
-  \textbf{Computer Vision} & PyTorch, OpenCV, CNNs, ViTs, YOLO, RF-DETR, SAM, modelos generativos, detección, segmentación \\
-  \textbf{MLOps y código} & Python, C++ (especificación), R, Docker, MLflow, TensorBoard, Git, AWS, Linux, uv; estadística \\
-  \textbf{Idiomas} & Español (nativo) · Inglés (uso profesional) \\
+  \textbf{Computer Vision} & PyTorch, OpenCV, CNNs, ViTs, YOLO, RF-DETR, SAM, clasificación, detección, segmentación, OCR \\
+  \textbf{MLOps y código} & Python, SQL, C++ (especificación), R, ONNX, TensorRT, cuantización, Docker, MLflow, TensorBoard, Git, AWS, Linux, uv; estadística \\
+  \textbf{Idiomas} & Español y valenciano (nativo) · Inglés (uso profesional) \\
 \end{tabularx}
 
 \end{document}

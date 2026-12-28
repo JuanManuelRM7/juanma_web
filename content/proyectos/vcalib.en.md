@@ -1,9 +1,9 @@
 ---
 title: "vcalib: differentiable calibration filters for RF-DETR under illumination shift"
-description: "A ~2 KB filter, fitted label-free in minutes on a CPU, gives a frozen detector back the activations and the mAP it loses when the lighting changes."
+description: "Research in progress: a ~2 KB filter, fitted label-free in minutes on a CPU, that aims to give a frozen detector back what it loses when the lighting changes. Preliminary results on 6 real scenes."
 date: 2026-07-04
 role: "Author · research and development"
-period: "June – July 2026"
+period: "Since June 2026, ongoing"
 org: "Personal project, open source"
 stack: [PyTorch, RF-DETR, SAM3, LibreYOLO, uv, pytest]
 links:
@@ -14,7 +14,7 @@ metrics:
   - value: "20.4%"
     label: "recovery of the detection outputs, improving on every scene"
   - value: "0.580"
-    label: "AP@[.5:.95] with the filter, vs 0.544 reference and 0.377 under the shift"
+    label: "AP@[.5:.95] with the filter, vs 0.544 reference and 0.377 under the shift (6 scenes, SAM3 pseudo-labels)"
   - value: "~2 KB"
     label: "filter; ~3.5 min to fit on a laptop CPU"
 tags: ["computer vision", "RF-DETR", "domain shift", "PyTorch"]
@@ -100,9 +100,9 @@ Before the real pairs, a synthetic sweep of 200 configurations (filter × layer 
 
 Best sweep configuration: `spatial_tone_curve` (P=8, K=3) on `projector`, 30.7% reduction; `lut_3d` (N=9) reaches 29.6%.
 
-## What is proven and what is next
+## What has been measured and what is next
 
-**Proven.** A tiny, label-free filter pulls a frozen detector's internal representations back toward the reference condition (35.9% on real held-out pairs). The effect reaches the detection head (20.4%) and the mAP against independent pseudo-ground-truth. And it is cheap: thousands of parameters, minutes on a CPU, zero retraining.
+**Measured so far, on 6 scenes.** A tiny, label-free filter pulls a frozen detector's internal representations back toward the reference condition (35.9% on real held-out pairs). The effect reaches the detection head (20.4%) and the mAP against independent pseudo-ground-truth. And it is cheap: thousands of parameters, minutes on a CPU, zero retraining.
 
 **Next milestone.** mAP against human ground truth with a full retrain as the upper bound; confirming that one filter fitted once per environment holds across a whole stream of frames, not just isolated pairs; and an edge-deploy CLI that turns "fit and swap a filter" into a single command.
 

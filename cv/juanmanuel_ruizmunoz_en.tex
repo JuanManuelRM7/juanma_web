@@ -69,7 +69,7 @@
 
 %----------PROFILE----------
 \section{Profile}
-\small{ML Engineer with a Physics and Mathematics background and 2+ years taking computer vision and language models from research to production. I build end-to-end systems (data, training, evaluation, deployment) for industrial inspection, including a LoRA-fine-tuned multimodal OCR running at 98.56\% exact match in production. Rigorous by training: I want to understand why a model works before shipping it. Published at DCAI'25.}
+\small{ML Engineer with a Physics and Mathematics background and 2.5+ years of experience in computer vision and LLMs. I cover the full cycle for industrial inspection: data, training, evaluation and optimisation with ONNX and TensorRT so that models run on the client's own machines. I built a LoRA-fine-tuned multimodal OCR that is in production. Rigorous by training: I want to understand why a model works before shipping it. Published at DCAI'25.}
 
 %----------EXPERIENCE----------
 \section{Experience}
@@ -79,11 +79,12 @@
     {Vraia Corp.}{06/2025 -- Present}
     {ML Engineer · Computer Vision \& LLMs}{Elche, Spain}
     \resumeItemListStart
-      \resumeItem{Built a \textbf{multimodal OCR} for tyre-sidewall text end to end: fine-tuned \textbf{GLM-OCR} with \textbf{LoRA} (LLaMA-Factory) on a 2$\times$RTX 3090 server, added a post-processing correction stage and served it with \textbf{vLLM}, reaching \textbf{98.56\% exact match in production}.}
-      \resumeItem{Designed and trained \textbf{detection and segmentation} models (CNNs, Vision Transformers, YOLO, RF-DETR) for industrial tyre inspection and \textbf{defect detection}: \textbf{0.83 mAP@50:95} on multi-class segmentation over proprietary datasets of thousands of images.}
+      \resumeItem{Built a \textbf{multimodal OCR} for tyre-sidewall text end to end: fine-tuned \textbf{GLM-OCR} with \textbf{LoRA} (LLaMA-Factory) on a 2$\times$RTX 3090 server, added a post-processing correction stage and served it with \textbf{vLLM}: \textbf{98.56\% exact match} in internal evaluation, with consistent results in production.}
+      \resumeItem{Designed and trained \textbf{classification, detection and segmentation} models (CNNs, Vision Transformers, YOLO, RF-DETR) for industrial tyre inspection and \textbf{defect detection}: \textbf{0.83 mAP@50:95} on multi-class segmentation over proprietary datasets of thousands of images.}
+      \resumeItem{Export models to \textbf{ONNX and TensorRT} and \textbf{quantise} them to run on-premise, on the client's machines. Validate each release against the version in production, on machines with different GPUs and drivers, before deployment.}
       \resumeItem{Diagnosed and mitigated mask collapse on thin ring-shaped parts in a 7-class \textbf{RF-DETR} segmentation model (window/shutter components) by re-weighting the mask loss.}
-      \resumeItem{Built a \textbf{synthetic defect generation} pipeline with generative models to augment scarce defect classes and improve detection robustness.}
-      \resumeItem{\textbf{MLOps}: ETL and augmentation pipelines for visual datasets; deployment and monitoring with \textbf{Docker, MLflow} and TensorBoard; evaluation protocols (precision, recall, F1, mAP, IoU); algorithm specifications in \textbf{C++} for integration by the client's engineering team.}
+      \resumeItem{Analyse failures reported by the client: reproduce them, trace the cause and assess whether retraining is needed.}
+      \resumeItem{Develop internal libraries and \textbf{ETL} pipelines to build, transform and augment visual datasets; track experiments with \textbf{MLflow}; write algorithm specifications in \textbf{C++} for integration by the client's engineering team.}
     \resumeItemListEnd
 
   \resumeSubheading
@@ -110,7 +111,7 @@
   \resumeProjectHeading
     {\textbf{vcalib} -- calibration filters for RF-DETR under illumination shift}{\href{https://github.com/juanmanuelruizm/vcalib}{open source}}
     \resumeItemListStart
-      \resumeItem{A differentiable filter with a few thousand parameters that corrects illumination shift \textit{before} a frozen detector, with no retraining and no labels. On 6 real scenes unseen during fitting, \textbf{AP@[.5:.95] rises from 0.377 to 0.580} with the filter (0.544 under the reference condition), measured against independent SAM\,3 pseudo-ground truth. Fitted in $\sim$3.5 min on a laptop CPU.}
+      \resumeItem{Research in progress. A $\sim$2 KB differentiable filter that aims to correct illumination shift \textit{before} a frozen detector, so that it does not need retraining. Fitted without labels, in minutes, on a laptop CPU.}
     \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -140,9 +141,9 @@
 \small
 \begin{tabularx}{\textwidth}{@{}p{1.21in}>{\raggedright\arraybackslash}X@{}}
   \textbf{LLMs \& NLP} & LoRA fine-tuning (LLaMA-Factory), Transformers, RAG, vLLM, Ollama, vector DBs (ChromaDB, FAISS), multi-agent \\
-  \textbf{Computer Vision} & PyTorch, OpenCV, CNNs, ViTs, YOLO, RF-DETR, SAM, generative models, detection, segmentation \\
-  \textbf{MLOps \& Code} & Python, C++ (spec), R, Docker, MLflow, TensorBoard, Git, AWS, Linux, uv; statistical analysis \\
-  \textbf{Languages} & Spanish (native) · English (working proficiency) \\
+  \textbf{Computer Vision} & PyTorch, OpenCV, CNNs, ViTs, YOLO, RF-DETR, SAM, classification, detection, segmentation, OCR \\
+  \textbf{MLOps \& Code} & Python, SQL, C++ (spec), R, ONNX, TensorRT, quantisation, Docker, MLflow, TensorBoard, Git, AWS, Linux, uv; statistical analysis \\
+  \textbf{Languages} & Spanish and Valencian/Catalan (native) · English (working proficiency) \\
 \end{tabularx}
 
 \end{document}
